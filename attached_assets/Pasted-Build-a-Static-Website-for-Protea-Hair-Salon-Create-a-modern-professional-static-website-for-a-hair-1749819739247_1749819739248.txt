@@ -1,0 +1,112 @@
+Build a Static Website for Protea Hair Salon
+Create a modern, professional static website for a hair salon called "Protea" (named after the flower). This should serve as a solid foundation that can be easily expanded later.
+Design Requirements
+Color Scheme:
+
+Primary: Off-white and beige tones
+Secondary: Natural greens (sage, eucalyptus, forest green)
+Accent: Earth tones (warm browns, soft golds)
+Text: Charcoal gray for readability
+Use nature-inspired colors throughout
+
+Visual Style:
+
+Clean, minimalist design
+Nature-inspired aesthetic
+Professional yet welcoming
+Mobile-responsive design
+Modern typography (consider fonts like Poppins, Inter, or similar clean sans-serif)
+
+Required Pages/Sections
+
+Header Navigation
+
+Logo area (text-based for now: "Protea")
+Navigation menu: Home, Services, About, Contact
+Phone number prominently displayed
+
+
+Hero Section
+
+Compelling headline about the salon
+Brief tagline
+Call-to-action button (Book Appointment)
+Space for hero image (placeholder for now)
+
+
+Services Section
+
+Title: "Our Services"
+Grid layout with placeholder cards for:
+
+Hair Cuts & Styling
+Color Services
+Treatments
+Special Occasions
+
+
+Each card should have space for service name, brief description, and pricing
+
+
+About Section
+
+Brief salon description
+Mission/philosophy
+Space for team member profiles (placeholder content)
+
+
+Contact Section
+
+Contact form (Name, Email, Phone, Message, Preferred Service)
+Salon address and hours
+Phone and email
+Space for map integration
+
+
+Footer
+
+Quick links
+Contact info
+Social media icons (placeholder)
+Copyright notice
+
+
+
+Technical Specifications
+
+Use semantic HTML5
+CSS Grid and Flexbox for layouts
+Mobile-first responsive design
+Smooth scroll navigation
+Hover effects and subtle animations
+Optimized for fast loading
+Clean, well-commented code
+Accessibility features (alt tags, proper heading hierarchy, keyboard navigation)
+
+Content Guidelines
+
+Use placeholder content that reflects a professional hair salon
+Include nature/flower metaphors where appropriate (referencing the Protea theme)
+Maintain a warm, welcoming tone
+Ensure all text is easily readable
+Include calls-to-action throughout
+
+File Structure
+Create a well-organized file structure:
+index.html
+css/
+  styles.css
+js/
+  main.js (for any interactive elements)
+images/
+  (placeholder folder for future images)
+Additional Features to Include
+
+Smooth scrolling between sections
+Contact form validation
+Mobile hamburger menu
+Loading animations
+Image optimization ready
+SEO-friendly structure (meta tags, proper headings)
+
+Please ensure the website is production-ready but easily expandable for future enhancements like booking systems, gallery, blog, or e-commerce features.
