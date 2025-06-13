@@ -1,0 +1,23 @@
+# Images Directory
+
+This directory is reserved for future image assets including:
+- Hero section images
+- Service icons and photos
+- Team member photos
+- Salon interior photos
+- Before/after gallery images
+- Logo files
+- Social media images
+
+The website is currently designed to work with placeholder content and can easily accommodate images when they become available.
+
+Recommended image formats:
+- SVG for icons and simple graphics
+- WebP for photos (with JPEG fallbacks)
+- PNG for images requiring transparency
+
+Image optimization guidelines:
+- Compress images for web delivery
+- Use responsive image techniques
+- Implement lazy loading for performance
+- Include proper alt text for accessibility
