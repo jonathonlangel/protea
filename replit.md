@@ -112,7 +112,8 @@ Preferred communication style: Simple, everyday language.
 
 - June 18, 2025: Successfully replaced hair salon website with comprehensive junk removal company website
   - Built complete business website with 8 service categories
-  - Implemented comprehensive quote request form with instant estimates
+  - Moved quote form to hero section and simplified to essential fields only
+  - Streamlined form to just name, phone, service type, and description
   - Added transparent pricing section with 3 tiers
   - Created 4-step process explanation
   - Included customer testimonials and trust indicators

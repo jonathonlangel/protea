@@ -144,10 +144,8 @@ class Navigation {
 // =============== FORM HANDLER CLASS ===============
 class FormHandler {
     constructor() {
-        this.quoteForm = document.getElementById('quote-form-element');
+        this.heroQuoteForm = document.getElementById('hero-quote-form');
         this.contactForm = document.getElementById('contact-form');
-        this.estimateDisplay = document.getElementById('estimate-display');
-        this.estimatePrice = document.getElementById('estimate-price');
         
         this.init();
     }
@@ -157,15 +155,9 @@ class FormHandler {
     }
 
     bindEvents() {
-        // Quote form submission
-        if (this.quoteForm) {
-            this.quoteForm.addEventListener('submit', (e) => this.handleSubmit(e, 'quote'));
-            
-            // Real-time estimate calculation
-            const volumeSelect = document.getElementById('volume');
-            if (volumeSelect) {
-                volumeSelect.addEventListener('change', () => this.updateEstimate());
-            }
+        // Hero quote form submission
+        if (this.heroQuoteForm) {
+            this.heroQuoteForm.addEventListener('submit', (e) => this.handleSubmit(e, 'quote'));
         }
 
         // Contact form submission
@@ -202,11 +194,6 @@ class FormHandler {
             await this.submitForm(form, formType);
             this.showSuccess(formType);
             form.reset();
-            
-            // Hide estimate if quote form
-            if (formType === 'quote' && this.estimateDisplay) {
-                this.estimateDisplay.style.display = 'none';
-            }
             
         } catch (error) {
             this.showError('There was an error submitting your form. Please try again or call us directly.');
@@ -308,7 +295,7 @@ class FormHandler {
         successElement.className = 'form__success';
         successElement.innerHTML = `<i class="fas fa-check-circle"></i> ${message}`;
         
-        const form = formType === 'quote' ? this.quoteForm : this.contactForm;
+        const form = formType === 'quote' ? this.heroQuoteForm : this.contactForm;
         form.insertBefore(successElement, form.firstChild);
         
         // Remove success message after 5 seconds
@@ -338,35 +325,7 @@ class FormHandler {
         }
     }
 
-    updateEstimate() {
-        const volumeSelect = document.getElementById('volume');
-        if (!volumeSelect || !this.estimateDisplay || !this.estimatePrice) return;
-        
-        const volume = volumeSelect.value;
-        let priceRange = '';
-        
-        switch (volume) {
-            case 'small':
-                priceRange = '$150 - $250';
-                break;
-            case 'medium':
-                priceRange = '$300 - $450';
-                break;
-            case 'large':
-                priceRange = '$500 - $700';
-                break;
-            case 'multiple':
-                priceRange = '$700+';
-                break;
-            default:
-                this.estimateDisplay.style.display = 'none';
-                return;
-        }
-        
-        this.estimatePrice.textContent = priceRange;
-        this.estimateDisplay.style.display = 'block';
-        this.estimateDisplay.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }
+
 
     async submitForm(form, formType) {
         // Simulate API call

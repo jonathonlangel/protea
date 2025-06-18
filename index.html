@@ -58,7 +58,7 @@
                         <a href="#contact" class="nav__link">Contact</a>
                     </li>
                     <li class="nav__item">
-                        <a href="#quote-form" class="nav__link nav__cta">Get Quote</a>
+                        <a href="#home" class="nav__link nav__cta">Get Quote</a>
                     </li>
                 </ul>
                 
@@ -75,7 +75,7 @@
 
     <!-- Main Content -->
     <main class="main">
-        <!-- Hero Section -->
+        <!-- Hero Section with Quote Form -->
         <section class="hero section" id="home">
             <div class="hero__container container">
                 <div class="hero__content">
@@ -101,25 +101,56 @@
                             </div>
                         </div>
                         
-                        <div class="hero__buttons">
-                            <a href="#quote-form" class="btn btn--primary btn--large">
-                                <i class="fas fa-calculator"></i> Get Free Quote
-                            </a>
-                            <a href="tel:555-JUNK-NOW" class="btn btn--secondary btn--large">
-                                <i class="fas fa-phone"></i> Call Now
-                            </a>
-                        </div>
-                        
                         <div class="hero__service-area">
                             <i class="fas fa-map-marker-alt"></i>
                             <span>Serving Metro City and Surrounding Areas</span>
                         </div>
                     </div>
                     
-                    <div class="hero__image">
-                        <div class="hero__image-placeholder">
-                            <i class="fas fa-truck-moving"></i>
-                            <p>Professional Junk Removal Team</p>
+                    <div class="hero__quote">
+                        <div class="quote-card">
+                            <h2 class="quote-card__title">Get Your Free Quote</h2>
+                            <p class="quote-card__subtitle">Quick estimate in 2 minutes</p>
+                            
+                            <form class="hero__form" id="hero-quote-form">
+                                <div class="form__group">
+                                    <input type="text" id="hero-name" name="name" class="form__input" placeholder="Your Name" required>
+                                </div>
+                                
+                                <div class="form__group">
+                                    <input type="tel" id="hero-phone" name="phone" class="form__input" placeholder="Phone Number" required>
+                                </div>
+                                
+                                <div class="form__group">
+                                    <select id="hero-service" name="service" class="form__select">
+                                        <option value="">What needs to be removed?</option>
+                                        <option value="furniture">Furniture</option>
+                                        <option value="appliances">Appliances</option>
+                                        <option value="construction">Construction Debris</option>
+                                        <option value="general">General Junk</option>
+                                        <option value="estate">Estate Cleanout</option>
+                                        <option value="commercial">Commercial Cleanout</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form__group">
+                                    <textarea id="hero-description" name="description" class="form__textarea" rows="3" 
+                                        placeholder="Brief description of items to be removed..." required></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn btn--primary btn--large btn--full">
+                                    <i class="fas fa-calculator"></i>
+                                    <span class="btn__text">Get Free Estimate</span>
+                                    <span class="btn__loading" style="display: none;">
+                                        <i class="fas fa-spinner fa-spin"></i>
+                                    </span>
+                                </button>
+                                
+                                <div class="quote-card__note">
+                                    Or call us directly: <a href="tel:555-JUNK-NOW" class="quote-card__phone">(555) JUNK-NOW</a>
+                                </div>
+                            </form>
                         </div>
                     </div>
                 </div>
@@ -355,191 +386,7 @@
             </div>
         </section>
 
-        <!-- Quote Form Section -->
-        <section class="quote-form section" id="quote-form">
-            <div class="container">
-                <div class="section__header">
-                    <h2 class="section__title">Get Your Free Quote</h2>
-                    <p class="section__description">
-                        Fill out the form below for an instant estimate
-                    </p>
-                </div>
-                
-                <form class="quote__form" id="quote-form-element">
-                    <div class="form__grid">
-                        <div class="form__section">
-                            <h3 class="form__section-title">Contact Information</h3>
-                            
-                            <div class="form__group">
-                                <label for="name" class="form__label">Full Name *</label>
-                                <input type="text" id="name" name="name" class="form__input" required>
-                            </div>
-                            
-                            <div class="form__row">
-                                <div class="form__group">
-                                    <label for="phone" class="form__label">Phone Number *</label>
-                                    <input type="tel" id="phone" name="phone" class="form__input" required>
-                                </div>
-                                
-                                <div class="form__group">
-                                    <label for="email" class="form__label">Email Address *</label>
-                                    <input type="email" id="email" name="email" class="form__input" required>
-                                </div>
-                            </div>
-                            
-                            <div class="form__group">
-                                <label for="address" class="form__label">Service Address *</label>
-                                <input type="text" id="address" name="address" class="form__input" required>
-                            </div>
-                        </div>
-                        
-                        <div class="form__section">
-                            <h3 class="form__section-title">Job Details</h3>
-                            
-                            <div class="form__row">
-                                <div class="form__group">
-                                    <label for="service-type" class="form__label">Service Type *</label>
-                                    <select id="service-type" name="service-type" class="form__select" required>
-                                        <option value="">Select Service</option>
-                                        <option value="residential">Residential Cleanout</option>
-                                        <option value="commercial">Commercial Junk Removal</option>
-                                        <option value="construction">Construction Debris</option>
-                                        <option value="appliance">Appliance Removal</option>
-                                        <option value="furniture">Furniture Removal</option>
-                                        <option value="estate">Estate Cleanout</option>
-                                        <option value="hoarding">Hoarding Cleanup</option>
-                                    </select>
-                                </div>
-                                
-                                <div class="form__group">
-                                    <label for="property-type" class="form__label">Property Type *</label>
-                                    <select id="property-type" name="property-type" class="form__select" required>
-                                        <option value="">Select Type</option>
-                                        <option value="residential">Residential</option>
-                                        <option value="commercial">Commercial</option>
-                                    </select>
-                                </div>
-                            </div>
-                            
-                            <div class="form__row">
-                                <div class="form__group">
-                                    <label for="access-level" class="form__label">Access Level *</label>
-                                    <select id="access-level" name="access-level" class="form__select" required>
-                                        <option value="">Select Access</option>
-                                        <option value="ground">Ground Floor</option>
-                                        <option value="stairs">Stairs Required</option>
-                                        <option value="elevator">Elevator Available</option>
-                                    </select>
-                                </div>
-                                
-                                <div class="form__group">
-                                    <label for="volume" class="form__label">Estimated Volume *</label>
-                                    <select id="volume" name="volume" class="form__select" required>
-                                        <option value="">Select Volume</option>
-                                        <option value="small">Small Load (1/4 truck)</option>
-                                        <option value="medium">Medium Load (1/2 truck)</option>
-                                        <option value="large">Large Load (full truck)</option>
-                                        <option value="multiple">Multiple Trucks</option>
-                                    </select>
-                                </div>
-                            </div>
-                            
-                            <div class="form__group">
-                                <label for="items" class="form__label">Item Types</label>
-                                <div class="form__checkboxes">
-                                    <label class="checkbox__label">
-                                        <input type="checkbox" name="items[]" value="furniture">
-                                        <span class="checkbox__custom"></span>
-                                        Furniture
-                                    </label>
-                                    <label class="checkbox__label">
-                                        <input type="checkbox" name="items[]" value="appliances">
-                                        <span class="checkbox__custom"></span>
-                                        Appliances
-                                    </label>
-                                    <label class="checkbox__label">
-                                        <input type="checkbox" name="items[]" value="electronics">
-                                        <span class="checkbox__custom"></span>
-                                        Electronics
-                                    </label>
-                                    <label class="checkbox__label">
-                                        <input type="checkbox" name="items[]" value="debris">
-                                        <span class="checkbox__custom"></span>
-                                        General Debris
-                                    </label>
-                                    <label class="checkbox__label">
-                                        <input type="checkbox" name="items[]" value="construction">
-                                        <span class="checkbox__custom"></span>
-                                        Construction Materials
-                                    </label>
-                                    <label class="checkbox__label">
-                                        <input type="checkbox" name="items[]" value="yard-waste">
-                                        <span class="checkbox__custom"></span>
-                                        Yard Waste
-                                    </label>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="form__section">
-                            <h3 class="form__section-title">Schedule & Details</h3>
-                            
-                            <div class="form__row">
-                                <div class="form__group">
-                                    <label for="preferred-date" class="form__label">Preferred Date</label>
-                                    <input type="date" id="preferred-date" name="preferred-date" class="form__input">
-                                </div>
-                                
-                                <div class="form__group">
-                                    <label for="preferred-time" class="form__label">Preferred Time</label>
-                                    <select id="preferred-time" name="preferred-time" class="form__select">
-                                        <option value="">Select Time</option>
-                                        <option value="morning">Morning (8 AM - 12 PM)</option>
-                                        <option value="afternoon">Afternoon (12 PM - 5 PM)</option>
-                                        <option value="evening">Evening (5 PM - 8 PM)</option>
-                                        <option value="flexible">Flexible</option>
-                                    </select>
-                                </div>
-                            </div>
-                            
-                            <div class="form__group">
-                                <label for="details" class="form__label">Additional Details</label>
-                                <textarea id="details" name="details" class="form__textarea" rows="4" 
-                                    placeholder="Please describe any special requirements, access issues, or additional information about your junk removal needs..."></textarea>
-                            </div>
-                            
-                            <div class="form__group">
-                                <label for="photos" class="form__label">Upload Photos (Optional)</label>
-                                <input type="file" id="photos" name="photos" class="form__file" multiple accept="image/*">
-                                <p class="form__help">Upload photos to help us provide a more accurate estimate</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="form__estimate" id="estimate-display" style="display: none;">
-                        <div class="estimate__content">
-                            <h3 class="estimate__title">Estimated Cost</h3>
-                            <div class="estimate__price" id="estimate-price">$0 - $0</div>
-                            <p class="estimate__note">Final price determined on-site based on actual volume</p>
-                        </div>
-                    </div>
-                    
-                    <div class="form__actions">
-                        <button type="submit" class="btn btn--primary btn--large">
-                            <i class="fas fa-calculator"></i>
-                            <span class="btn__text">Get Free Quote</span>
-                            <span class="btn__loading" style="display: none;">
-                                <i class="fas fa-spinner fa-spin"></i>
-                            </span>
-                        </button>
-                        
-                        <p class="form__note">
-                            Or call us directly at <a href="tel:555-JUNK-NOW" class="form__phone">(555) JUNK-NOW</a>
-                        </p>
-                    </div>
-                </form>
-            </div>
-        </section>
+
 
         <!-- About Section -->
         <section class="about section" id="about">
