@@ -1,0 +1,114 @@
+Junk Removal Company Website Builder Prompt
+Build a modern, professional website for a junk removal company with the following specifications:
+Company Name Options (choose one or suggest similar):
+
+Clean Sweep Junk Removal
+Swift Haul Solutions
+Clear Space Removal Co.
+Rapid Junk Pros
+Fresh Start Hauling
+
+Core Website Requirements:
+1. Homepage Design
+
+Hero Section: Eye-catching banner with company name, tagline ("Fast, Reliable, Eco-Friendly Junk Removal"), and prominent "Get Free Quote" button
+Trust Indicators: "Licensed & Insured", "Same-Day Service Available", "Eco-Friendly Disposal"
+Service Area: Clearly state coverage area (e.g., "Serving [City] and Surrounding Areas")
+Before/After Photos: Image gallery showing transformation results
+
+2. Services Section
+Include these key services with descriptions:
+
+Residential Cleanouts (homes, garages, basements, attics)
+Commercial Junk Removal (offices, retail spaces, warehouses)
+Construction Debris (renovation waste, demolition cleanup)
+Appliance Removal (refrigerators, washers, dryers, etc.)
+Furniture Removal (old couches, mattresses, desks)
+Estate Cleanouts (compassionate, thorough service)
+Hoarding Cleanup (sensitive, professional approach)
+
+3. Quote Request Form (Priority Feature)
+Create a comprehensive form with:
+
+Contact Information: Name, phone, email, address
+Service Type: Dropdown with service categories
+Job Details:
+
+Property type (residential/commercial)
+Access level (ground floor, stairs, elevator)
+Volume estimate (small load, truck load, multiple trucks)
+Item types (furniture, appliances, general debris, etc.)
+
+
+Preferred Date/Time: Calendar picker with time slots
+Additional Details: Text area for special requirements
+Photos Upload: Allow customers to upload pictures of items
+Instant Estimate: If possible, provide rough pricing based on selections
+
+4. Essential Pages
+
+About Us: Company story, experience, values, team photo
+Pricing: Transparent pricing structure or ranges, "no hidden fees" guarantee
+Process: Step-by-step explanation (Schedule → Arrive → Quote → Remove → Clean)
+Service Areas: Map or list of covered locations
+Contact: Phone, email, address, business hours, contact form
+
+5. Design & Features
+
+Mobile-Responsive: Ensure perfect mobile experience
+Call-to-Action Buttons: Multiple "Call Now" and "Get Quote" buttons throughout
+Click-to-Call: Phone numbers should be clickable on mobile
+Fast Loading: Optimize images and code for speed
+Professional Color Scheme: Use blues, greens, or oranges to convey trust and energy
+Clean Layout: Uncluttered design that's easy to navigate
+
+6. Trust & Credibility Elements
+
+Customer Reviews/Testimonials: Rotating testimonials with photos
+Better Business Bureau Rating: If applicable
+Insurance & Licensing Info: Display credentials prominently
+Satisfaction Guarantee: "100% Satisfaction Guaranteed" badge
+Years of Experience: Highlight company longevity
+Eco-Friendly Practices: Mention donation and recycling efforts
+
+7. Contact Information (Make Prominent)
+
+Phone Number: Large, bold, in header and multiple locations
+Service Hours: Clearly displayed (e.g., "7 Days a Week, 8 AM - 8 PM")
+Emergency/Same-Day Service: Highlight availability
+Service Area: Specific cities/zip codes covered
+
+8. Additional Features to Include
+
+Online Booking Calendar: Allow customers to schedule directly
+Live Chat Widget: For immediate customer support
+FAQ Section: Address common questions about pricing, process, items accepted
+Blog/Tips Section: Decluttering tips, recycling information
+Social Media Links: Connect to Facebook, Google Business Profile
+Google Maps Integration: Show service area and office location
+
+Technical Requirements:
+
+Clean, semantic HTML structure
+Responsive CSS (mobile-first approach)
+Contact form with validation
+Fast loading times
+SEO-friendly structure with proper headings
+Local SEO optimization (schema markup for local business)
+
+Content Tone:
+
+Professional yet approachable
+Emphasize reliability, speed, and environmental responsibility
+Use action-oriented language ("Get Your Space Back Today!")
+Address common pain points (stress, time constraints, heavy lifting)
+
+Key Conversion Elements:
+
+Multiple quote request forms/buttons throughout the site
+Prominent phone number in header
+Trust signals on every page
+Clear pricing information
+Strong guarantees and service promises
+
+Build this as a complete, functional website with all forms working and ready to deploy. Include placeholder content that can be easily customized for the specific business location and details.
