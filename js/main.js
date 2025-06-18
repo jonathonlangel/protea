@@ -1,21 +1,45 @@
-/**
- * Protea Hair Salon - Main JavaScript File
- * Handles navigation, form validation, smooth scrolling, and interactive features
- */
+// =============== MAIN APPLICATION ===============
+class JunkRemovalApp {
+    constructor() {
+        this.navigation = null;
+        this.formHandler = null;
+        this.scrollAnimations = null;
+        this.init();
+    }
 
-// DOM Elements
-const navMenu = document.getElementById('nav-menu');
-const navToggle = document.getElementById('nav-toggle');
-const navClose = document.getElementById('nav-close');
-const navLinks = document.querySelectorAll('.nav__link');
-const header = document.getElementById('header');
-const scrollTopBtn = document.getElementById('scroll-top');
-const contactForm = document.getElementById('contact-form');
-const formSuccess = document.getElementById('form-success');
+    init() {
+        // Wait for DOM to be ready
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', () => this.initializeComponents());
+        } else {
+            this.initializeComponents();
+        }
+    }
 
-// Navigation functionality
+    initializeComponents() {
+        // Initialize all components
+        this.navigation = new Navigation();
+        this.formHandler = new FormHandler();
+        this.scrollAnimations = new ScrollAnimations();
+        
+        // Initialize utility functions
+        initScrollTop();
+        initPhoneFormatting();
+        initKeyboardNavigation();
+        
+        console.log('Junk Removal App initialized');
+    }
+}
+
+// =============== NAVIGATION CLASS ===============
 class Navigation {
     constructor() {
+        this.header = document.getElementById('header');
+        this.navMenu = document.getElementById('nav-menu');
+        this.navToggle = document.getElementById('nav-toggle');
+        this.navClose = document.getElementById('nav-close');
+        this.navLinks = document.querySelectorAll('.nav__link');
+        
         this.init();
     }
 
@@ -26,65 +50,52 @@ class Navigation {
 
     bindEvents() {
         // Mobile menu toggle
-        if (navToggle) {
-            navToggle.addEventListener('click', () => this.showMenu());
+        if (this.navToggle) {
+            this.navToggle.addEventListener('click', () => this.showMenu());
         }
 
-        if (navClose) {
-            navClose.addEventListener('click', () => this.hideMenu());
+        if (this.navClose) {
+            this.navClose.addEventListener('click', () => this.hideMenu());
         }
 
-        // Close menu when clicking on a link
-        navLinks.forEach(link => {
+        // Close menu when clicking on nav links
+        this.navLinks.forEach(link => {
             link.addEventListener('click', (e) => {
                 e.preventDefault();
                 const targetId = link.getAttribute('href');
-                this.hideMenu();
                 this.smoothScroll(targetId);
-                this.setActiveLink(link);
+                this.hideMenu();
             });
         });
 
-        // Close menu when clicking outside
+        // Header scroll effect
+        window.addEventListener('scroll', Utils.throttle(() => {
+            this.handleHeaderScroll();
+            this.updateActiveLink();
+        }, 100));
+
+        // Close mobile menu when clicking outside
         document.addEventListener('click', (e) => {
-            if (!navMenu.contains(e.target) && !navToggle.contains(e.target)) {
+            if (!this.navMenu.contains(e.target) && !this.navToggle.contains(e.target)) {
                 this.hideMenu();
             }
-        });
-
-        // Smooth scroll for all internal links
-        document.querySelectorAll('a[href^="#"]').forEach(link => {
-            link.addEventListener('click', (e) => {
-                e.preventDefault();
-                const targetId = link.getAttribute('href');
-                if (targetId !== '#') {
-                    this.smoothScroll(targetId);
-                }
-            });
-        });
-
-        // Update active link on scroll
-        window.addEventListener('scroll', () => {
-            this.updateActiveLink();
-            this.handleHeaderScroll();
-            this.handleScrollTop();
         });
     }
 
     showMenu() {
-        navMenu.classList.add('show-menu');
+        this.navMenu.classList.add('show-menu');
         document.body.style.overflow = 'hidden';
     }
 
     hideMenu() {
-        navMenu.classList.remove('show-menu');
+        this.navMenu.classList.remove('show-menu');
         document.body.style.overflow = '';
     }
 
     smoothScroll(targetId) {
         const targetElement = document.querySelector(targetId);
         if (targetElement) {
-            const headerHeight = header.offsetHeight;
+            const headerHeight = this.header.offsetHeight;
             const targetPosition = targetElement.offsetTop - headerHeight;
             
             window.scrollTo({
@@ -95,98 +106,117 @@ class Navigation {
     }
 
     setActiveLink(activeLink) {
-        navLinks.forEach(link => link.classList.remove('active-link'));
+        this.navLinks.forEach(link => {
+            link.classList.remove('active-link');
+        });
         activeLink.classList.add('active-link');
     }
 
     updateActiveLink() {
         const sections = document.querySelectorAll('section[id]');
-        const scrollY = window.pageYOffset;
-        const headerHeight = header.offsetHeight;
+        const scrollPosition = window.scrollY + this.header.offsetHeight + 50;
 
         sections.forEach(section => {
+            const sectionTop = section.offsetTop;
             const sectionHeight = section.offsetHeight;
-            const sectionTop = section.offsetTop - headerHeight - 50;
             const sectionId = section.getAttribute('id');
             const correspondingLink = document.querySelector(`.nav__link[href="#${sectionId}"]`);
 
-            if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
-                navLinks.forEach(link => link.classList.remove('active-link'));
+            if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
                 if (correspondingLink) {
-                    correspondingLink.classList.add('active-link');
+                    this.setActiveLink(correspondingLink);
                 }
             }
         });
     }
 
     handleHeaderScroll() {
-        if (window.scrollY > 80) {
-            header.classList.add('scroll-header');
+        if (window.scrollY >= 50) {
+            this.header.style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
+            this.header.style.backdropFilter = 'blur(10px)';
         } else {
-            header.classList.remove('scroll-header');
-        }
-    }
-
-    handleScrollTop() {
-        if (window.scrollY > 400) {
-            scrollTopBtn.classList.add('show');
-        } else {
-            scrollTopBtn.classList.remove('show');
+            this.header.style.backgroundColor = '#ffffff';
+            this.header.style.backdropFilter = 'none';
         }
     }
 }
 
-// Form validation and handling
+// =============== FORM HANDLER CLASS ===============
 class FormHandler {
     constructor() {
+        this.quoteForm = document.getElementById('quote-form-element');
+        this.contactForm = document.getElementById('contact-form');
+        this.estimateDisplay = document.getElementById('estimate-display');
+        this.estimatePrice = document.getElementById('estimate-price');
+        
         this.init();
     }
 
     init() {
-        if (contactForm) {
-            this.bindEvents();
-        }
+        this.bindEvents();
     }
 
     bindEvents() {
-        contactForm.addEventListener('submit', (e) => this.handleSubmit(e));
-        
-        // Real-time validation
-        const inputs = contactForm.querySelectorAll('input, textarea, select');
-        inputs.forEach(input => {
+        // Quote form submission
+        if (this.quoteForm) {
+            this.quoteForm.addEventListener('submit', (e) => this.handleSubmit(e, 'quote'));
+            
+            // Real-time estimate calculation
+            const volumeSelect = document.getElementById('volume');
+            if (volumeSelect) {
+                volumeSelect.addEventListener('change', () => this.updateEstimate());
+            }
+        }
+
+        // Contact form submission
+        if (this.contactForm) {
+            this.contactForm.addEventListener('submit', (e) => this.handleSubmit(e, 'contact'));
+        }
+
+        // Form validation on input
+        const formInputs = document.querySelectorAll('.form__input, .form__select, .form__textarea');
+        formInputs.forEach(input => {
             input.addEventListener('blur', () => this.validateField(input));
             input.addEventListener('input', () => this.clearError(input));
         });
     }
 
-    async handleSubmit(e) {
+    async handleSubmit(e, formType) {
         e.preventDefault();
         
-        if (!this.validateForm()) {
+        const form = e.target;
+        const submitButton = form.querySelector('button[type="submit"]');
+        const buttonText = submitButton.querySelector('.btn__text');
+        const buttonLoading = submitButton.querySelector('.btn__loading');
+        
+        // Validate form
+        if (!this.validateForm(form)) {
             return;
         }
-
-        const submitBtn = contactForm.querySelector('.form__button');
-        const btnText = submitBtn.querySelector('.button__text');
-        const btnIcon = submitBtn.querySelector('.button__icon');
         
-        // Show loading state
-        this.setLoadingState(submitBtn, btnText, btnIcon, true);
+        // Set loading state
+        this.setLoadingState(submitButton, buttonText, buttonLoading, true);
         
         try {
-            // Simulate form submission (replace with actual API call)
-            await this.submitForm();
-            this.showSuccess();
-            contactForm.reset();
+            // Simulate form submission
+            await this.submitForm(form, formType);
+            this.showSuccess(formType);
+            form.reset();
+            
+            // Hide estimate if quote form
+            if (formType === 'quote' && this.estimateDisplay) {
+                this.estimateDisplay.style.display = 'none';
+            }
+            
         } catch (error) {
-            this.showError('Failed to send message. Please try again.');
+            this.showError('There was an error submitting your form. Please try again or call us directly.');
         } finally {
-            this.setLoadingState(submitBtn, btnText, btnIcon, false);
+            this.setLoadingState(submitButton, buttonText, buttonLoading, false);
         }
     }
 
-    validateForm() {
-        const requiredFields = contactForm.querySelectorAll('input[required], textarea[required]');
+    validateForm(form) {
+        const requiredFields = form.querySelectorAll('[required]');
         let isValid = true;
 
         requiredFields.forEach(field => {
@@ -195,43 +225,38 @@ class FormHandler {
             }
         });
 
-        // Validate email format
-        const emailField = contactForm.querySelector('input[type="email"]');
-        if (emailField && !this.validateEmail(emailField.value)) {
-            this.showFieldError(emailField, 'Please enter a valid email address');
-            isValid = false;
-        }
-
-        // Validate phone format (optional)
-        const phoneField = contactForm.querySelector('input[type="tel"]');
-        if (phoneField && phoneField.value && !this.validatePhone(phoneField.value)) {
-            this.showFieldError(phoneField, 'Please enter a valid phone number');
-            isValid = false;
-        }
-
         return isValid;
     }
 
     validateField(field) {
         const value = field.value.trim();
-        
-        if (field.hasAttribute('required') && !value) {
-            this.showFieldError(field, `${this.getFieldLabel(field)} is required`);
-            return false;
-        }
+        let isValid = true;
+        let errorMessage = '';
 
-        if (field.type === 'email' && value && !this.validateEmail(value)) {
-            this.showFieldError(field, 'Please enter a valid email address');
-            return false;
-        }
-
-        if (field.type === 'tel' && value && !this.validatePhone(value)) {
-            this.showFieldError(field, 'Please enter a valid phone number');
-            return false;
-        }
-
+        // Clear previous errors
         this.clearError(field);
-        return true;
+
+        // Required field validation
+        if (field.hasAttribute('required') && !value) {
+            errorMessage = `${this.getFieldLabel(field)} is required.`;
+            isValid = false;
+        }
+        // Email validation
+        else if (field.type === 'email' && value && !this.validateEmail(value)) {
+            errorMessage = 'Please enter a valid email address.';
+            isValid = false;
+        }
+        // Phone validation
+        else if (field.type === 'tel' && value && !this.validatePhone(value)) {
+            errorMessage = 'Please enter a valid phone number.';
+            isValid = false;
+        }
+
+        if (!isValid) {
+            this.showFieldError(field, errorMessage);
+        }
+
+        return isValid;
     }
 
     validateEmail(email) {
@@ -240,123 +265,171 @@ class FormHandler {
     }
 
     validatePhone(phone) {
-        const phoneRegex = /^[\+]?[\d\s\-\(\)]{10,}$/;
-        return phoneRegex.test(phone);
+        const phoneRegex = /^[\+]?[1-9][\d]{0,15}$/;
+        const cleanPhone = phone.replace(/[\s\-\(\)\.]/g, '');
+        return phoneRegex.test(cleanPhone) && cleanPhone.length >= 10;
     }
 
     getFieldLabel(field) {
-        const label = contactForm.querySelector(`label[for="${field.id}"]`);
-        return label ? label.textContent.replace('*', '').trim() : field.name;
+        const label = document.querySelector(`label[for="${field.id}"]`);
+        return label ? label.textContent.replace('*', '').trim() : 'This field';
     }
 
     showFieldError(field, message) {
-        const errorElement = document.getElementById(`${field.id}-error`);
-        if (errorElement) {
-            errorElement.textContent = message;
-            errorElement.classList.add('show');
+        field.classList.add('error');
+        
+        // Remove existing error message
+        const existingError = field.parentNode.querySelector('.form__error');
+        if (existingError) {
+            existingError.remove();
         }
-        field.style.borderColor = 'var(--color-error)';
+
+        // Add new error message
+        const errorElement = document.createElement('div');
+        errorElement.className = 'form__error';
+        errorElement.innerHTML = `<i class="fas fa-exclamation-circle"></i> ${message}`;
+        field.parentNode.appendChild(errorElement);
     }
 
     clearError(field) {
-        const errorElement = document.getElementById(`${field.id}-error`);
+        field.classList.remove('error');
+        const errorElement = field.parentNode.querySelector('.form__error');
         if (errorElement) {
-            errorElement.textContent = '';
-            errorElement.classList.remove('show');
+            errorElement.remove();
         }
-        field.style.borderColor = '';
     }
 
-    showSuccess() {
-        formSuccess.classList.add('show');
+    showSuccess(formType) {
+        const message = formType === 'quote' 
+            ? 'Thank you! We\'ve received your quote request and will contact you within 2 hours with your free estimate.'
+            : 'Thank you! We\'ve received your message and will get back to you as soon as possible.';
+        
+        const successElement = document.createElement('div');
+        successElement.className = 'form__success';
+        successElement.innerHTML = `<i class="fas fa-check-circle"></i> ${message}`;
+        
+        const form = formType === 'quote' ? this.quoteForm : this.contactForm;
+        form.insertBefore(successElement, form.firstChild);
+        
+        // Remove success message after 5 seconds
         setTimeout(() => {
-            formSuccess.classList.remove('show');
+            successElement.remove();
         }, 5000);
+        
+        // Scroll to success message
+        successElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
 
     showError(message) {
-        // Create temporary error message
-        const errorDiv = document.createElement('div');
-        errorDiv.className = 'form__error show';
-        errorDiv.style.cssText = `
-            background-color: var(--color-error);
-            color: white;
-            padding: var(--spacing-md);
-            border-radius: var(--border-radius);
-            margin-top: var(--spacing-md);
-            text-align: center;
-        `;
-        errorDiv.textContent = message;
-        
-        contactForm.appendChild(errorDiv);
-        
-        setTimeout(() => {
-            errorDiv.remove();
-        }, 5000);
+        alert(message); // Simple alert for now, could be improved with a custom modal
     }
 
-    setLoadingState(button, textElement, iconElement, isLoading) {
+    setLoadingState(button, textElement, loadingElement, isLoading) {
         if (isLoading) {
             button.disabled = true;
-            textElement.textContent = 'Sending...';
-            iconElement.className = 'fas fa-spinner fa-spin';
+            button.classList.add('btn--loading');
+            if (textElement) textElement.style.display = 'none';
+            if (loadingElement) loadingElement.style.display = 'inline-flex';
         } else {
             button.disabled = false;
-            textElement.textContent = 'Send Message';
-            iconElement.className = 'fas fa-paper-plane button__icon';
+            button.classList.remove('btn--loading');
+            if (textElement) textElement.style.display = 'inline';
+            if (loadingElement) loadingElement.style.display = 'none';
         }
     }
 
-    async submitForm() {
-        // Simulate API call delay
+    updateEstimate() {
+        const volumeSelect = document.getElementById('volume');
+        if (!volumeSelect || !this.estimateDisplay || !this.estimatePrice) return;
+        
+        const volume = volumeSelect.value;
+        let priceRange = '';
+        
+        switch (volume) {
+            case 'small':
+                priceRange = '$150 - $250';
+                break;
+            case 'medium':
+                priceRange = '$300 - $450';
+                break;
+            case 'large':
+                priceRange = '$500 - $700';
+                break;
+            case 'multiple':
+                priceRange = '$700+';
+                break;
+            default:
+                this.estimateDisplay.style.display = 'none';
+                return;
+        }
+        
+        this.estimatePrice.textContent = priceRange;
+        this.estimateDisplay.style.display = 'block';
+        this.estimateDisplay.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    async submitForm(form, formType) {
+        // Simulate API call
         return new Promise((resolve) => {
-            setTimeout(resolve, 2000);
+            setTimeout(() => {
+                console.log(`${formType} form submitted`, new FormData(form));
+                resolve();
+            }, 2000);
         });
     }
 }
 
-// Scroll animations
+// =============== SCROLL ANIMATIONS CLASS ===============
 class ScrollAnimations {
     constructor() {
+        this.observer = null;
         this.init();
     }
 
     init() {
-        this.observeElements();
-    }
-
-    observeElements() {
-        const animateElements = document.querySelectorAll('.service__card, .value, .team__member, .contact__item');
-        
         if ('IntersectionObserver' in window) {
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        this.animateElement(entry.target);
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            });
-
-            animateElements.forEach(element => {
-                element.style.opacity = '0';
-                element.style.transform = 'translateY(30px)';
-                observer.observe(element);
-            });
+            this.observeElements();
         }
     }
 
+    observeElements() {
+        const options = {
+            root: null,
+            rootMargin: '0px 0px -100px 0px',
+            threshold: 0.1
+        };
+
+        this.observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    this.animateElement(entry.target);
+                    this.observer.unobserve(entry.target);
+                }
+            });
+        }, options);
+
+        // Observe elements that should animate
+        const animateElements = document.querySelectorAll(`
+            .service__card,
+            .process__step,
+            .pricing__card,
+            .testimonial,
+            .value,
+            .stat,
+            .contact__item
+        `);
+
+        animateElements.forEach(element => {
+            this.observer.observe(element);
+        });
+    }
+
     animateElement(element) {
-        element.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-        element.style.opacity = '1';
-        element.style.transform = 'translateY(0)';
+        element.classList.add('fade-in-up');
     }
 }
 
-// Utility functions
+// =============== UTILITY FUNCTIONS ===============
 class Utils {
     static debounce(func, wait) {
         let timeout;
@@ -384,10 +457,22 @@ class Utils {
     }
 }
 
-// Scroll to top functionality
+// =============== SCROLL TO TOP FUNCTIONALITY ===============
 function initScrollTop() {
-    if (scrollTopBtn) {
-        scrollTopBtn.addEventListener('click', () => {
+    const scrollTopButton = document.getElementById('scroll-top');
+    
+    if (scrollTopButton) {
+        // Show/hide scroll top button
+        window.addEventListener('scroll', Utils.throttle(() => {
+            if (window.scrollY > 300) {
+                scrollTopButton.classList.add('show');
+            } else {
+                scrollTopButton.classList.remove('show');
+            }
+        }, 100));
+
+        // Scroll to top when clicked
+        scrollTopButton.addEventListener('click', () => {
             window.scrollTo({
                 top: 0,
                 behavior: 'smooth'
@@ -396,102 +481,50 @@ function initScrollTop() {
     }
 }
 
-// Phone number formatting
+// =============== PHONE NUMBER FORMATTING ===============
 function initPhoneFormatting() {
-    const phoneInput = document.getElementById('phone');
-    if (phoneInput) {
-        phoneInput.addEventListener('input', (e) => {
-            let value = e.target.value.replace(/\D/g, '');
-            if (value.length >= 6) {
-                value = value.replace(/(\d{3})(\d{3})(\d{4})/, '($1) $2-$3');
-            } else if (value.length >= 3) {
-                value = value.replace(/(\d{3})(\d{3})/, '($1) $2');
-            }
-            e.target.value = value;
+    const phoneInputs = document.querySelectorAll('input[type="tel"]');
+    
+    phoneInputs.forEach(input => {
+        input.addEventListener('input', (e) => {
+            let x = e.target.value.replace(/\D/g, '').match(/(\d{0,3})(\d{0,3})(\d{0,4})/);
+            e.target.value = !x[2] ? x[1] : '(' + x[1] + ') ' + x[2] + (x[3] ? '-' + x[3] : '');
         });
-    }
+    });
 }
 
-// Keyboard navigation enhancement
+// =============== KEYBOARD NAVIGATION ===============
 function initKeyboardNavigation() {
+    // Handle escape key to close mobile menu
     document.addEventListener('keydown', (e) => {
-        // Close mobile menu with Escape key
-        if (e.key === 'Escape' && navMenu.classList.contains('show-menu')) {
-            navMenu.classList.remove('show-menu');
-            document.body.style.overflow = '';
-        }
-
-        // Navigate between form fields with Enter key
-        if (e.key === 'Enter' && e.target.tagName !== 'TEXTAREA' && e.target.tagName !== 'BUTTON') {
-            const formElements = Array.from(contactForm?.querySelectorAll('input, select, textarea, button') || []);
-            const currentIndex = formElements.indexOf(e.target);
-            const nextElement = formElements[currentIndex + 1];
-            
-            if (nextElement) {
-                e.preventDefault();
-                nextElement.focus();
+        if (e.key === 'Escape') {
+            const navMenu = document.getElementById('nav-menu');
+            if (navMenu && navMenu.classList.contains('show-menu')) {
+                navMenu.classList.remove('show-menu');
+                document.body.style.overflow = '';
             }
         }
     });
-}
 
-// Performance optimization for scroll events
-const optimizedScrollHandler = Utils.throttle(() => {
-    if (window.navigation) {
-        window.navigation.updateActiveLink();
-        window.navigation.handleHeaderScroll();
-        window.navigation.handleScrollTop();
-    }
-}, 16); // ~60fps
+    // Improve focus visibility
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Tab') {
+            document.body.classList.add('keyboard-navigation');
+        }
+    });
 
-// Initialize everything when DOM is loaded
-document.addEventListener('DOMContentLoaded', () => {
-    // Initialize main functionality
-    window.navigation = new Navigation();
-    window.formHandler = new FormHandler();
-    window.scrollAnimations = new ScrollAnimations();
-    
-    // Initialize additional features
-    initScrollTop();
-    initPhoneFormatting();
-    initKeyboardNavigation();
-    
-    // Replace default scroll handler with optimized version
-    window.removeEventListener('scroll', window.navigation.handleScroll);
-    window.addEventListener('scroll', optimizedScrollHandler);
-    
-    // Add loading class removal after everything is loaded
-    document.body.classList.add('loaded');
-});
-
-// Handle page visibility changes
-document.addEventListener('visibilitychange', () => {
-    if (document.hidden) {
-        // Page is hidden, pause any animations or heavy operations
-        document.body.classList.add('page-hidden');
-    } else {
-        // Page is visible again
-        document.body.classList.remove('page-hidden');
-    }
-});
-
-// Error handling for uncaught errors
-window.addEventListener('error', (e) => {
-    console.error('An error occurred:', e.error);
-    // You could send this to an error tracking service
-});
-
-// Service Worker registration for future PWA capabilities
-if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-        // Service worker registration can be added here in the future
-        console.log('Ready for service worker registration');
+    document.addEventListener('mousedown', () => {
+        document.body.classList.remove('keyboard-navigation');
     });
 }
 
-// Export for testing purposes (if needed)
+// =============== INITIALIZE APPLICATION ===============
+const app = new JunkRemovalApp();
+
+// Export for potential testing
 if (typeof module !== 'undefined' && module.exports) {
     module.exports = {
+        JunkRemovalApp,
         Navigation,
         FormHandler,
         ScrollAnimations,

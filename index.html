@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Protea Hair Salon - Professional hair services in a nature-inspired setting. Expert cuts, coloring, treatments, and styling for all occasions.">
-    <meta name="keywords" content="hair salon, hair cuts, hair coloring, hair treatments, styling, Protea">
-    <meta name="author" content="Protea Hair Salon">
+    <meta name="description" content="Clean Sweep Junk Removal - Fast, Reliable, Eco-Friendly junk removal services. Licensed & Insured with same-day service available.">
+    <meta name="keywords" content="junk removal, hauling, cleanout, debris removal, furniture removal, appliance removal">
+    <meta name="author" content="Clean Sweep Junk Removal">
     
-    <title>Protea Hair Salon - Natural Beauty, Professional Care</title>
+    <title>Clean Sweep Junk Removal - Fast, Reliable, Eco-Friendly</title>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,7 +25,13 @@
     <header class="header" id="header">
         <nav class="nav container">
             <div class="nav__logo">
-                <h2>Protea</h2>
+                <h2><i class="fas fa-truck"></i> Clean Sweep</h2>
+            </div>
+            
+            <div class="nav__contact-info">
+                <a href="tel:555-JUNK-NOW" class="nav__phone">
+                    <i class="fas fa-phone"></i> (555) JUNK-NOW
+                </a>
             </div>
             
             <div class="nav__menu" id="nav-menu">
@@ -37,23 +43,25 @@
                         <a href="#services" class="nav__link">Services</a>
                     </li>
                     <li class="nav__item">
+                        <a href="#process" class="nav__link">Process</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#pricing" class="nav__link">Pricing</a>
+                    </li>
+                    <li class="nav__item">
                         <a href="#about" class="nav__link">About</a>
                     </li>
                     <li class="nav__item">
                         <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#quote-form" class="nav__link nav__cta">Get Quote</a>
                     </li>
                 </ul>
                 
                 <div class="nav__close" id="nav-close">
                     <i class="fas fa-times"></i>
                 </div>
-            </div>
-            
-            <div class="nav__contact">
-                <a href="tel:+1234567890" class="nav__phone">
-                    <i class="fas fa-phone"></i>
-                    (123) 456-7890
-                </a>
             </div>
             
             <div class="nav__toggle" id="nav-toggle">
@@ -63,23 +71,53 @@
     </header>
 
     <!-- Main Content -->
-    <main>
+    <main class="main">
         <!-- Hero Section -->
         <section class="hero section" id="home">
             <div class="hero__container container">
                 <div class="hero__content">
-                    <h1 class="hero__title">Where Natural Beauty Blooms</h1>
-                    <p class="hero__description">
-                        Experience the artistry of hair care in our nature-inspired salon. 
-                        Like the resilient Protea flower, we help your natural beauty flourish.
-                    </p>
-                    <a href="#contact" class="button hero__button">Book Your Appointment</a>
-                </div>
-                
-                <div class="hero__image">
-                    <div class="hero__placeholder">
-                        <i class="fas fa-cut"></i>
-                        <p>Hero Image</p>
+                    <div class="hero__text">
+                        <h1 class="hero__title">Fast, Reliable, Eco-Friendly Junk Removal</h1>
+                        <p class="hero__description">
+                            Get your space back today! We handle all types of junk removal with professional, 
+                            same-day service. Licensed, insured, and committed to eco-friendly disposal.
+                        </p>
+                        
+                        <div class="hero__trust-indicators">
+                            <div class="trust-indicator">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Licensed & Insured</span>
+                            </div>
+                            <div class="trust-indicator">
+                                <i class="fas fa-clock"></i>
+                                <span>Same-Day Service</span>
+                            </div>
+                            <div class="trust-indicator">
+                                <i class="fas fa-leaf"></i>
+                                <span>Eco-Friendly</span>
+                            </div>
+                        </div>
+                        
+                        <div class="hero__buttons">
+                            <a href="#quote-form" class="btn btn--primary btn--large">
+                                <i class="fas fa-calculator"></i> Get Free Quote
+                            </a>
+                            <a href="tel:555-JUNK-NOW" class="btn btn--secondary btn--large">
+                                <i class="fas fa-phone"></i> Call Now
+                            </a>
+                        </div>
+                        
+                        <div class="hero__service-area">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Serving Metro City and Surrounding Areas</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hero__image">
+                        <div class="hero__image-placeholder">
+                            <i class="fas fa-truck-moving"></i>
+                            <p>Professional Junk Removal Team</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -88,130 +126,561 @@
         <!-- Services Section -->
         <section class="services section" id="services">
             <div class="container">
-                <h2 class="section__title">Our Services</h2>
-                <p class="section__description">
-                    Discover our comprehensive range of professional hair services, 
-                    each designed to enhance your natural beauty.
-                </p>
+                <div class="section__header">
+                    <h2 class="section__title">Our Services</h2>
+                    <p class="section__description">
+                        We handle all types of junk removal with professional care and eco-friendly disposal
+                    </p>
+                </div>
                 
                 <div class="services__grid">
                     <div class="service__card">
                         <div class="service__icon">
-                            <i class="fas fa-cut"></i>
+                            <i class="fas fa-home"></i>
                         </div>
-                        <h3 class="service__title">Hair Cuts & Styling</h3>
+                        <h3 class="service__title">Residential Cleanouts</h3>
                         <p class="service__description">
-                            Expert cuts and styling tailored to your face shape and lifestyle. 
-                            From classic to contemporary, we create looks that suit you perfectly.
+                            Complete home cleanouts including garages, basements, attics, and living spaces. 
+                            Perfect for moving, downsizing, or spring cleaning.
                         </p>
-                        <div class="service__price">Starting at $45</div>
                     </div>
                     
                     <div class="service__card">
                         <div class="service__icon">
-                            <i class="fas fa-palette"></i>
+                            <i class="fas fa-building"></i>
                         </div>
-                        <h3 class="service__title">Color Services</h3>
+                        <h3 class="service__title">Commercial Junk Removal</h3>
                         <p class="service__description">
-                            Transform your look with our premium coloring services. 
-                            From subtle highlights to bold transformations, we bring your vision to life.
+                            Office cleanouts, retail space clearing, and warehouse debris removal. 
+                            We work around your schedule to minimize business disruption.
                         </p>
-                        <div class="service__price">Starting at $75</div>
                     </div>
                     
                     <div class="service__card">
                         <div class="service__icon">
-                            <i class="fas fa-spa"></i>
+                            <i class="fas fa-hard-hat"></i>
                         </div>
-                        <h3 class="service__title">Hair Treatments</h3>
+                        <h3 class="service__title">Construction Debris</h3>
                         <p class="service__description">
-                            Nourish and restore your hair with our luxurious treatment services. 
-                            Deep conditioning, keratin treatments, and scalp care for healthy hair.
+                            Safe removal of renovation waste, demolition cleanup, and construction materials. 
+                            Proper disposal of all construction debris.
                         </p>
-                        <div class="service__price">Starting at $35</div>
                     </div>
                     
                     <div class="service__card">
                         <div class="service__icon">
-                            <i class="fas fa-crown"></i>
+                            <i class="fas fa-tv"></i>
                         </div>
-                        <h3 class="service__title">Special Occasions</h3>
+                        <h3 class="service__title">Appliance Removal</h3>
                         <p class="service__description">
-                            Look stunning for your special moments. Bridal styling, updos, 
-                            and elegant looks for weddings, proms, and celebrations.
+                            Safe removal and eco-friendly disposal of refrigerators, washers, dryers, 
+                            stoves, and all other household appliances.
                         </p>
-                        <div class="service__price">Starting at $85</div>
+                    </div>
+                    
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <i class="fas fa-couch"></i>
+                        </div>
+                        <h3 class="service__title">Furniture Removal</h3>
+                        <p class="service__description">
+                            Professional removal of old couches, mattresses, desks, chairs, and all types 
+                            of furniture. We'll handle the heavy lifting.
+                        </p>
+                    </div>
+                    
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3 class="service__title">Estate Cleanouts</h3>
+                        <p class="service__description">
+                            Compassionate and thorough estate cleanout services. We handle everything 
+                            with care and respect during difficult times.
+                        </p>
+                    </div>
+                    
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h3 class="service__title">Hoarding Cleanup</h3>
+                        <p class="service__description">
+                            Sensitive and professional hoarding cleanup services. We work with 
+                            compassion and confidentiality to restore your space.
+                        </p>
+                    </div>
+                    
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <i class="fas fa-recycle"></i>
+                        </div>
+                        <h3 class="service__title">Eco-Friendly Disposal</h3>
+                        <p class="service__description">
+                            We donate, recycle, and properly dispose of all items. Committed to 
+                            keeping as much as possible out of landfills.
+                        </p>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process section" id="process">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">How It Works</h2>
+                    <p class="section__description">
+                        Simple 4-step process to get your space back
+                    </p>
+                </div>
+                
+                <div class="process__steps">
+                    <div class="process__step">
+                        <div class="process__number">1</div>
+                        <div class="process__icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h3 class="process__title">Schedule</h3>
+                        <p class="process__description">
+                            Call us or book online. We offer same-day and next-day appointments 
+                            to fit your schedule.
+                        </p>
+                    </div>
+                    
+                    <div class="process__step">
+                        <div class="process__number">2</div>
+                        <div class="process__icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3 class="process__title">Arrive</h3>
+                        <p class="process__description">
+                            Our professional team arrives on time with all necessary equipment 
+                            and protective gear.
+                        </p>
+                    </div>
+                    
+                    <div class="process__step">
+                        <div class="process__number">3</div>
+                        <div class="process__icon">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <h3 class="process__title">Quote</h3>
+                        <p class="process__description">
+                            We provide an upfront, no-obligation quote based on volume. 
+                            No hidden fees or surprises.
+                        </p>
+                    </div>
+                    
+                    <div class="process__step">
+                        <div class="process__number">4</div>
+                        <div class="process__icon">
+                            <i class="fas fa-broom"></i>
+                        </div>
+                        <h3 class="process__title">Remove & Clean</h3>
+                        <p class="process__description">
+                            We remove all items safely and sweep up afterward. You're left 
+                            with a clean, clutter-free space.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing section" id="pricing">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Transparent Pricing</h2>
+                    <p class="section__description">
+                        No hidden fees - you only pay for the space your junk takes up in our truck
+                    </p>
+                </div>
+                
+                <div class="pricing__grid">
+                    <div class="pricing__card">
+                        <div class="pricing__header">
+                            <h3 class="pricing__title">Small Load</h3>
+                            <div class="pricing__price">$150-250</div>
+                            <p class="pricing__subtitle">Up to 1/4 truck</p>
+                        </div>
+                        <ul class="pricing__features">
+                            <li><i class="fas fa-check"></i> Single room items</li>
+                            <li><i class="fas fa-check"></i> Few pieces of furniture</li>
+                            <li><i class="fas fa-check"></i> Small appliances</li>
+                            <li><i class="fas fa-check"></i> Same day service</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pricing__card pricing__card--featured">
+                        <div class="pricing__badge">Most Popular</div>
+                        <div class="pricing__header">
+                            <h3 class="pricing__title">Medium Load</h3>
+                            <div class="pricing__price">$300-450</div>
+                            <p class="pricing__subtitle">Up to 1/2 truck</p>
+                        </div>
+                        <ul class="pricing__features">
+                            <li><i class="fas fa-check"></i> Multiple room cleanout</li>
+                            <li><i class="fas fa-check"></i> Large furniture pieces</li>
+                            <li><i class="fas fa-check"></i> Major appliances</li>
+                            <li><i class="fas fa-check"></i> Garage/basement items</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pricing__card">
+                        <div class="pricing__header">
+                            <h3 class="pricing__title">Large Load</h3>
+                            <div class="pricing__price">$500-700</div>
+                            <p class="pricing__subtitle">Up to full truck</p>
+                        </div>
+                        <ul class="pricing__features">
+                            <li><i class="fas fa-check"></i> Whole house cleanouts</li>
+                            <li><i class="fas fa-check"></i> Estate cleanouts</li>
+                            <li><i class="fas fa-check"></i> Construction debris</li>
+                            <li><i class="fas fa-check"></i> Commercial cleanouts</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="pricing__guarantee">
+                    <div class="guarantee__badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Satisfaction Guaranteed</span>
+                    </div>
+                    <p>No hidden fees • Free estimates • Eco-friendly disposal included</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Form Section -->
+        <section class="quote-form section" id="quote-form">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Get Your Free Quote</h2>
+                    <p class="section__description">
+                        Fill out the form below for an instant estimate
+                    </p>
+                </div>
+                
+                <form class="quote__form" id="quote-form-element">
+                    <div class="form__grid">
+                        <div class="form__section">
+                            <h3 class="form__section-title">Contact Information</h3>
+                            
+                            <div class="form__group">
+                                <label for="name" class="form__label">Full Name *</label>
+                                <input type="text" id="name" name="name" class="form__input" required>
+                            </div>
+                            
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="phone" class="form__label">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" class="form__input" required>
+                                </div>
+                                
+                                <div class="form__group">
+                                    <label for="email" class="form__label">Email Address *</label>
+                                    <input type="email" id="email" name="email" class="form__input" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="address" class="form__label">Service Address *</label>
+                                <input type="text" id="address" name="address" class="form__input" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form__section">
+                            <h3 class="form__section-title">Job Details</h3>
+                            
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="service-type" class="form__label">Service Type *</label>
+                                    <select id="service-type" name="service-type" class="form__select" required>
+                                        <option value="">Select Service</option>
+                                        <option value="residential">Residential Cleanout</option>
+                                        <option value="commercial">Commercial Junk Removal</option>
+                                        <option value="construction">Construction Debris</option>
+                                        <option value="appliance">Appliance Removal</option>
+                                        <option value="furniture">Furniture Removal</option>
+                                        <option value="estate">Estate Cleanout</option>
+                                        <option value="hoarding">Hoarding Cleanup</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form__group">
+                                    <label for="property-type" class="form__label">Property Type *</label>
+                                    <select id="property-type" name="property-type" class="form__select" required>
+                                        <option value="">Select Type</option>
+                                        <option value="residential">Residential</option>
+                                        <option value="commercial">Commercial</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="access-level" class="form__label">Access Level *</label>
+                                    <select id="access-level" name="access-level" class="form__select" required>
+                                        <option value="">Select Access</option>
+                                        <option value="ground">Ground Floor</option>
+                                        <option value="stairs">Stairs Required</option>
+                                        <option value="elevator">Elevator Available</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form__group">
+                                    <label for="volume" class="form__label">Estimated Volume *</label>
+                                    <select id="volume" name="volume" class="form__select" required>
+                                        <option value="">Select Volume</option>
+                                        <option value="small">Small Load (1/4 truck)</option>
+                                        <option value="medium">Medium Load (1/2 truck)</option>
+                                        <option value="large">Large Load (full truck)</option>
+                                        <option value="multiple">Multiple Trucks</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="items" class="form__label">Item Types</label>
+                                <div class="form__checkboxes">
+                                    <label class="checkbox__label">
+                                        <input type="checkbox" name="items[]" value="furniture">
+                                        <span class="checkbox__custom"></span>
+                                        Furniture
+                                    </label>
+                                    <label class="checkbox__label">
+                                        <input type="checkbox" name="items[]" value="appliances">
+                                        <span class="checkbox__custom"></span>
+                                        Appliances
+                                    </label>
+                                    <label class="checkbox__label">
+                                        <input type="checkbox" name="items[]" value="electronics">
+                                        <span class="checkbox__custom"></span>
+                                        Electronics
+                                    </label>
+                                    <label class="checkbox__label">
+                                        <input type="checkbox" name="items[]" value="debris">
+                                        <span class="checkbox__custom"></span>
+                                        General Debris
+                                    </label>
+                                    <label class="checkbox__label">
+                                        <input type="checkbox" name="items[]" value="construction">
+                                        <span class="checkbox__custom"></span>
+                                        Construction Materials
+                                    </label>
+                                    <label class="checkbox__label">
+                                        <input type="checkbox" name="items[]" value="yard-waste">
+                                        <span class="checkbox__custom"></span>
+                                        Yard Waste
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form__section">
+                            <h3 class="form__section-title">Schedule & Details</h3>
+                            
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="preferred-date" class="form__label">Preferred Date</label>
+                                    <input type="date" id="preferred-date" name="preferred-date" class="form__input">
+                                </div>
+                                
+                                <div class="form__group">
+                                    <label for="preferred-time" class="form__label">Preferred Time</label>
+                                    <select id="preferred-time" name="preferred-time" class="form__select">
+                                        <option value="">Select Time</option>
+                                        <option value="morning">Morning (8 AM - 12 PM)</option>
+                                        <option value="afternoon">Afternoon (12 PM - 5 PM)</option>
+                                        <option value="evening">Evening (5 PM - 8 PM)</option>
+                                        <option value="flexible">Flexible</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="details" class="form__label">Additional Details</label>
+                                <textarea id="details" name="details" class="form__textarea" rows="4" 
+                                    placeholder="Please describe any special requirements, access issues, or additional information about your junk removal needs..."></textarea>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="photos" class="form__label">Upload Photos (Optional)</label>
+                                <input type="file" id="photos" name="photos" class="form__file" multiple accept="image/*">
+                                <p class="form__help">Upload photos to help us provide a more accurate estimate</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form__estimate" id="estimate-display" style="display: none;">
+                        <div class="estimate__content">
+                            <h3 class="estimate__title">Estimated Cost</h3>
+                            <div class="estimate__price" id="estimate-price">$0 - $0</div>
+                            <p class="estimate__note">Final price determined on-site based on actual volume</p>
+                        </div>
+                    </div>
+                    
+                    <div class="form__actions">
+                        <button type="submit" class="btn btn--primary btn--large">
+                            <i class="fas fa-calculator"></i>
+                            <span class="btn__text">Get Free Quote</span>
+                            <span class="btn__loading" style="display: none;">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </span>
+                        </button>
+                        
+                        <p class="form__note">
+                            Or call us directly at <a href="tel:555-JUNK-NOW" class="form__phone">(555) JUNK-NOW</a>
+                        </p>
+                    </div>
+                </form>
             </div>
         </section>
 
         <!-- About Section -->
         <section class="about section" id="about">
             <div class="container">
-                <div class="about__container">
-                    <div class="about__content">
-                        <h2 class="section__title">About Protea</h2>
-                        <p class="about__description">
-                            Named after the resilient and beautiful Protea flower, our salon embodies 
-                            the same qualities of strength, beauty, and adaptability. We believe that 
-                            every client is unique, and we're dedicated to helping you discover and 
-                            express your individual style.
-                        </p>
+                <div class="about__content">
+                    <div class="about__text">
+                        <div class="section__header">
+                            <h2 class="section__title">About Clean Sweep</h2>
+                            <p class="section__description">
+                                Your trusted local junk removal experts
+                            </p>
+                        </div>
                         
-                        <div class="about__mission">
-                            <h3>Our Philosophy</h3>
+                        <div class="about__story">
                             <p>
-                                Like the Protea flower that adapts and thrives in diverse conditions, 
-                                we adapt our services to meet each client's unique needs. Our mission 
-                                is to provide exceptional hair care in a welcoming, nature-inspired 
-                                environment where your natural beauty can truly bloom.
+                                For over 10 years, Clean Sweep Junk Removal has been helping families and businesses 
+                                in Metro City reclaim their spaces. What started as a small family business has grown 
+                                into the area's most trusted junk removal service.
+                            </p>
+                            
+                            <p>
+                                We're committed to providing fast, reliable service while being responsible stewards 
+                                of our environment. That's why we donate usable items to local charities and recycle 
+                                everything possible, keeping as much as we can out of landfills.
                             </p>
                         </div>
                         
                         <div class="about__values">
                             <div class="value">
-                                <i class="fas fa-leaf"></i>
-                                <h4>Natural Beauty</h4>
-                                <p>Enhancing your natural features with sustainable practices</p>
+                                <div class="value__icon">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <div class="value__content">
+                                    <h3 class="value__title">Professional Service</h3>
+                                    <p class="value__description">Licensed, insured, and uniformed team members</p>
+                                </div>
                             </div>
+                            
                             <div class="value">
-                                <i class="fas fa-heart"></i>
-                                <h4>Personal Care</h4>
-                                <p>Individual attention and customized service for every client</p>
+                                <div class="value__icon">
+                                    <i class="fas fa-leaf"></i>
+                                </div>
+                                <div class="value__content">
+                                    <h3 class="value__title">Eco-Friendly</h3>
+                                    <p class="value__description">80% of items donated or recycled, not landfilled</p>
+                                </div>
                             </div>
+                            
                             <div class="value">
-                                <i class="fas fa-star"></i>
-                                <h4>Excellence</h4>
-                                <p>Commitment to the highest standards in hair care and service</p>
+                                <div class="value__icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="value__content">
+                                    <h3 class="value__title">Same-Day Service</h3>
+                                    <p class="value__description">Often available same-day, always on time</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="about__stats">
+                            <div class="stat">
+                                <div class="stat__number">10+</div>
+                                <div class="stat__label">Years Experience</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat__number">5000+</div>
+                                <div class="stat__label">Jobs Completed</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat__number">100%</div>
+                                <div class="stat__label">Satisfaction Rate</div>
                             </div>
                         </div>
                     </div>
                     
-                    <div class="about__team">
-                        <h3>Meet Our Team</h3>
-                        <div class="team__grid">
-                            <div class="team__member">
-                                <div class="member__photo">
-                                    <i class="fas fa-user"></i>
-                                </div>
-                                <h4>Sarah Johnson</h4>
-                                <p>Master Stylist & Owner</p>
-                            </div>
-                            <div class="team__member">
-                                <div class="member__photo">
-                                    <i class="fas fa-user"></i>
-                                </div>
-                                <h4>Maria Rodriguez</h4>
-                                <p>Color Specialist</p>
-                            </div>
-                            <div class="team__member">
-                                <div class="member__photo">
-                                    <i class="fas fa-user"></i>
-                                </div>
-                                <h4>Emma Chen</h4>
-                                <p>Senior Stylist</p>
-                            </div>
+                    <div class="about__image">
+                        <div class="about__image-placeholder">
+                            <i class="fas fa-users"></i>
+                            <p>Our Professional Team</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials section">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">What Our Customers Say</h2>
+                    <p class="section__description">
+                        Real reviews from satisfied customers
+                    </p>
+                </div>
+                
+                <div class="testimonials__grid">
+                    <div class="testimonial">
+                        <div class="testimonial__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial__text">
+                            "Clean Sweep made our estate cleanout so much easier during a difficult time. 
+                            They were professional, respectful, and handled everything with care."
+                        </p>
+                        <div class="testimonial__author">
+                            <strong>Sarah M.</strong> - Estate Cleanout
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial__text">
+                            "Same-day service when we needed to clear out our office space. Fair pricing, 
+                            professional team, and they even donated our old furniture to charity."
+                        </p>
+                        <div class="testimonial__author">
+                            <strong>Mike R.</strong> - Commercial Cleanout
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial__text">
+                            "Incredible service! They removed all our renovation debris and left the 
+                            basement spotless. Will definitely use them again for future projects."
+                        </p>
+                        <div class="testimonial__author">
+                            <strong>Jennifer L.</strong> - Construction Debris
                         </div>
                     </div>
                 </div>
@@ -221,105 +690,99 @@
         <!-- Contact Section -->
         <section class="contact section" id="contact">
             <div class="container">
-                <h2 class="section__title">Get In Touch</h2>
-                <p class="section__description">
-                    Ready to transform your look? Contact us to schedule your appointment 
-                    or ask any questions about our services.
-                </p>
+                <div class="section__header">
+                    <h2 class="section__title">Contact Us</h2>
+                    <p class="section__description">
+                        Ready to get started? Contact us today!
+                    </p>
+                </div>
                 
-                <div class="contact__container">
+                <div class="contact__content">
                     <div class="contact__info">
                         <div class="contact__item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h4>Visit Us</h4>
-                                <p>123 Beauty Boulevard<br>Garden City, CA 90210</p>
+                            <div class="contact__icon">
+                                <i class="fas fa-phone"></i>
                             </div>
-                        </div>
-                        
-                        <div class="contact__item">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h4>Call Us</h4>
-                                <p>(123) 456-7890</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact__item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h4>Email Us</h4>
-                                <p>hello@proteahairsalon.com</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact__item">
-                            <i class="fas fa-clock"></i>
-                            <div>
-                                <h4>Hours</h4>
-                                <p>
-                                    Mon-Fri: 9:00 AM - 7:00 PM<br>
-                                    Saturday: 8:00 AM - 6:00 PM<br>
-                                    Sunday: 10:00 AM - 5:00 PM
+                            <div class="contact__details">
+                                <h3 class="contact__title">Phone</h3>
+                                <p class="contact__text">
+                                    <a href="tel:555-JUNK-NOW">(555) JUNK-NOW</a>
                                 </p>
+                                <p class="contact__note">Available 7 days a week</p>
                             </div>
                         </div>
                         
-                        <div class="contact__map">
-                            <div class="map__placeholder">
-                                <i class="fas fa-map"></i>
-                                <p>Interactive Map</p>
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h3 class="contact__title">Email</h3>
+                                <p class="contact__text">
+                                    <a href="mailto:info@cleansweepjunk.com">info@cleansweepjunk.com</a>
+                                </p>
+                                <p class="contact__note">24 hour response time</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h3 class="contact__title">Service Hours</h3>
+                                <p class="contact__text">Monday - Sunday</p>
+                                <p class="contact__text">8:00 AM - 8:00 PM</p>
+                                <p class="contact__note">Same-day service available</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h3 class="contact__title">Service Area</h3>
+                                <p class="contact__text">Metro City & Surrounding Areas</p>
+                                <p class="contact__note">30-mile radius coverage</p>
                             </div>
                         </div>
                     </div>
                     
-                    <form class="contact__form" id="contact-form">
-                        <div class="form__group">
-                            <label for="name">Full Name *</label>
-                            <input type="text" id="name" name="name" required>
-                            <span class="form__error" id="name-error"></span>
-                        </div>
-                        
-                        <div class="form__group">
-                            <label for="email">Email Address *</label>
-                            <input type="email" id="email" name="email" required>
-                            <span class="form__error" id="email-error"></span>
-                        </div>
-                        
-                        <div class="form__group">
-                            <label for="phone">Phone Number</label>
-                            <input type="tel" id="phone" name="phone">
-                            <span class="form__error" id="phone-error"></span>
-                        </div>
-                        
-                        <div class="form__group">
-                            <label for="service">Preferred Service</label>
-                            <select id="service" name="service">
-                                <option value="">Select a service</option>
-                                <option value="cuts-styling">Hair Cuts & Styling</option>
-                                <option value="color">Color Services</option>
-                                <option value="treatments">Hair Treatments</option>
-                                <option value="special-occasions">Special Occasions</option>
-                                <option value="consultation">Consultation</option>
-                            </select>
-                        </div>
-                        
-                        <div class="form__group">
-                            <label for="message">Message *</label>
-                            <textarea id="message" name="message" rows="5" required placeholder="Tell us about your hair goals or any questions you have..."></textarea>
-                            <span class="form__error" id="message-error"></span>
-                        </div>
-                        
-                        <button type="submit" class="button form__button">
-                            <span class="button__text">Send Message</span>
-                            <i class="fas fa-paper-plane button__icon"></i>
-                        </button>
-                        
-                        <div class="form__success" id="form-success">
-                            <i class="fas fa-check-circle"></i>
-                            <p>Thank you! Your message has been sent successfully. We'll get back to you soon.</p>
-                        </div>
-                    </form>
+                    <div class="contact__form">
+                        <form class="simple-contact__form" id="contact-form">
+                            <div class="form__group">
+                                <label for="contact-name" class="form__label">Name *</label>
+                                <input type="text" id="contact-name" name="name" class="form__input" required>
+                            </div>
+                            
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="contact-phone" class="form__label">Phone *</label>
+                                    <input type="tel" id="contact-phone" name="phone" class="form__input" required>
+                                </div>
+                                
+                                <div class="form__group">
+                                    <label for="contact-email" class="form__label">Email *</label>
+                                    <input type="email" id="contact-email" name="email" class="form__input" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="contact-message" class="form__label">Message *</label>
+                                <textarea id="contact-message" name="message" class="form__textarea" rows="4" 
+                                    placeholder="Tell us about your junk removal needs..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn--primary btn--large">
+                                <i class="fas fa-paper-plane"></i>
+                                <span class="btn__text">Send Message</span>
+                                <span class="btn__loading" style="display: none;">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                </span>
+                            </button>
+                        </form>
+                    </div>
                 </div>
             </div>
         </section>
@@ -328,69 +791,71 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer__container">
-                <div class="footer__content">
-                    <div class="footer__section">
-                        <h3 class="footer__title">Protea Hair Salon</h3>
-                        <p class="footer__description">
-                            Where natural beauty blooms. Experience professional hair care 
-                            in our nature-inspired sanctuary.
-                        </p>
-                        <div class="footer__social">
-                            <a href="#" class="footer__social-link" aria-label="Facebook">
-                                <i class="fab fa-facebook-f"></i>
-                            </a>
-                            <a href="#" class="footer__social-link" aria-label="Instagram">
-                                <i class="fab fa-instagram"></i>
-                            </a>
-                            <a href="#" class="footer__social-link" aria-label="Twitter">
-                                <i class="fab fa-twitter"></i>
-                            </a>
-                            <a href="#" class="footer__social-link" aria-label="Pinterest">
-                                <i class="fab fa-pinterest-p"></i>
-                            </a>
-                        </div>
+            <div class="footer__content">
+                <div class="footer__section">
+                    <div class="footer__logo">
+                        <h3><i class="fas fa-truck"></i> Clean Sweep</h3>
+                        <p>Fast, Reliable, Eco-Friendly Junk Removal</p>
                     </div>
                     
-                    <div class="footer__section">
-                        <h4 class="footer__subtitle">Quick Links</h4>
-                        <ul class="footer__links">
-                            <li><a href="#home" class="footer__link">Home</a></li>
-                            <li><a href="#services" class="footer__link">Services</a></li>
-                            <li><a href="#about" class="footer__link">About</a></li>
-                            <li><a href="#contact" class="footer__link">Contact</a></li>
-                        </ul>
-                    </div>
-                    
-                    <div class="footer__section">
-                        <h4 class="footer__subtitle">Services</h4>
-                        <ul class="footer__links">
-                            <li><a href="#services" class="footer__link">Hair Cuts & Styling</a></li>
-                            <li><a href="#services" class="footer__link">Color Services</a></li>
-                            <li><a href="#services" class="footer__link">Hair Treatments</a></li>
-                            <li><a href="#services" class="footer__link">Special Occasions</a></li>
-                        </ul>
-                    </div>
-                    
-                    <div class="footer__section">
-                        <h4 class="footer__subtitle">Contact Info</h4>
-                        <div class="footer__contact">
-                            <p><i class="fas fa-map-marker-alt"></i> 123 Beauty Boulevard, Garden City, CA 90210</p>
-                            <p><i class="fas fa-phone"></i> (123) 456-7890</p>
-                            <p><i class="fas fa-envelope"></i> hello@proteahairsalon.com</p>
-                        </div>
+                    <div class="footer__contact">
+                        <p><i class="fas fa-phone"></i> (555) JUNK-NOW</p>
+                        <p><i class="fas fa-envelope"></i> info@cleansweepjunk.com</p>
                     </div>
                 </div>
                 
-                <div class="footer__bottom">
-                    <p>&copy; 2024 Protea Hair Salon. All rights reserved.</p>
+                <div class="footer__section">
+                    <h4 class="footer__title">Services</h4>
+                    <ul class="footer__links">
+                        <li><a href="#services">Residential Cleanouts</a></li>
+                        <li><a href="#services">Commercial Removal</a></li>
+                        <li><a href="#services">Construction Debris</a></li>
+                        <li><a href="#services">Appliance Removal</a></li>
+                        <li><a href="#services">Estate Cleanouts</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Company</h4>
+                    <ul class="footer__links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#process">Our Process</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Get Started</h4>
+                    <a href="#quote-form" class="btn btn--primary">Get Free Quote</a>
+                    <div class="footer__badges">
+                        <div class="badge">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Licensed & Insured</span>
+                        </div>
+                        <div class="badge">
+                            <i class="fas fa-leaf"></i>
+                            <span>Eco-Friendly</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <div class="footer__copyright">
+                    <p>&copy; 2025 Clean Sweep Junk Removal. All rights reserved.</p>
+                </div>
+                <div class="footer__legal">
+                    <a href="#privacy">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="#terms">Terms of Service</a>
                 </div>
             </div>
         </div>
     </footer>
 
     <!-- Scroll to Top Button -->
-    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+    <button class="scroll-top" id="scroll-top">
         <i class="fas fa-chevron-up"></i>
     </button>
 
