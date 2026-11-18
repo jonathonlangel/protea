@@ -1,125 +1,38 @@
-# Clean Sweep Junk Removal Website
+# Protea Salon Website
 
 ## Overview
 
-This is a professional website for Clean Sweep Junk Removal, a comprehensive junk removal service company. The website features modern design, comprehensive service listings, quote request functionality, and conversion-focused elements. Built as a single-page application using vanilla HTML, CSS, and JavaScript.
+Protea is a responsive, single-page salon website for Hair, Skin, and Nails services. Its visual direction follows the provided salon concepts: forest-green branding, warm ivory surfaces, editorial serif typography, natural greenery, and a calm local feel.
 
-## System Architecture
+## Technology
 
-### Frontend Architecture
-- **Single Page Application (SPA)**: Built with vanilla HTML5, CSS3, and ES6+ JavaScript
-- **Static Hosting**: Configured to run on Python's built-in HTTP server for development
-- **Responsive Design**: Mobile-first approach with CSS Grid and Flexbox layouts
-- **Component-Based CSS**: Organized using BEM methodology and CSS custom properties
+- Semantic HTML, custom CSS, and vanilla JavaScript
+- Python's built-in HTTP server for local preview
+- Google Fonts for Cormorant Garamond and DM Sans
+- Static files only; no build step or database
 
-### Technology Stack
-- **HTML5**: Semantic markup with proper meta tags and accessibility features
-- **CSS3**: Custom properties (CSS variables), Grid, Flexbox, and modern CSS features
-- **JavaScript ES6+**: Modular code with classes for navigation and form handling
-- **Python HTTP Server**: Development server for static file serving
-- **Google Fonts**: Poppins font family for typography
-- **Font Awesome**: Icon library for UI elements
+## Page Features
 
-## Key Components
+- Responsive header navigation with an accessible mobile menu
+- Salon interior hero image and service request calls to action
+- Hair, Skin, and Nails overview with service details
+- About section, image gallery, visit information, and footer
+- Request form with browser-side required-field validation
+- Keyboard navigation support and reduced-motion styles
 
-### 1. Navigation System
-- **Mobile-responsive navigation** with hamburger menu
-- **Smooth scrolling** between sections
-- **Active link highlighting** based on scroll position
-- **Sticky header** with background changes on scroll
+## Contact Form
 
-### 2. Color System
-- **Primary Colors**: Professional blue (#2563eb) for trust and reliability
-- **Secondary Colors**: Success green (#059669) for eco-friendly messaging
-- **Accent Colors**: Warning orange (#f59e0b) for call-to-action elements
-- **Neutral Colors**: Gray scale from light (#f9fafb) to dark (#111827)
+The request form currently provides a local preview confirmation only. It is not connected to a booking inbox or backend; connect a scheduling service before accepting real appointment requests.
 
-### 3. Typography System
-- **Font Family**: Poppins (Google Fonts)
-- **Font Scales**: Responsive typography using CSS custom properties
-- **Font Weights**: Light (300) to Bold (700) range
+## Run and Deployment
 
-### 4. Layout Structure
-- **Header**: Logo, navigation, and prominent phone number
-- **Hero Section**: Compelling headline with trust indicators and dual CTAs
-- **Services Section**: 8 comprehensive service categories
-- **Process Section**: 4-step process explanation
-- **Pricing Section**: Transparent pricing tiers with guarantee
-- **Quote Form Section**: Comprehensive quote request form with instant estimates
-- **About Section**: Company story, values, and statistics
-- **Testimonials Section**: Customer reviews with star ratings
-- **Contact Section**: Multiple contact methods and simple contact form
-- **Footer**: Company information, service links, and trust badges
+- Development server: `python3 -m http.server 5000 --bind 0.0.0.0`
+- Port 5000 is exposed as port 80
+- No compilation or database setup is required
 
-## Data Flow
+## Project Content
 
-### Client-Side Navigation
-1. User clicks navigation link
-2. JavaScript prevents default behavior
-3. Smooth scroll to target section
-4. Active link state updates
-5. Mobile menu closes (if open)
-
-### Form Handling
-1. User fills quote request or contact form
-2. JavaScript validates input with real-time feedback
-3. Quote form provides instant estimates based on volume selection
-4. Form data processed client-side with loading states
-5. Success/error feedback displayed with appropriate messaging
-6. Form reset on successful submission
-
-### Responsive Behavior
-1. CSS media queries detect screen size
-2. Layout adjusts using Grid/Flexbox
-3. Navigation switches to mobile menu
-4. Typography scales appropriately
-
-## External Dependencies
-
-### CDN Resources
-- **Google Fonts**: Poppins font family
-- **Font Awesome**: Icon library (v6.4.0)
-
-### Development Dependencies
-- **Python 3.11**: HTTP server for development
-- **Node.js 20**: Available for potential future enhancements
-
-## Deployment Strategy
-
-### Current Setup
-- **Development Server**: Python HTTP server on port 5000
-- **Static Files**: All assets served directly
-- **No Build Process**: Direct file serving without compilation
-
-### Deployment Configuration
-- **Port Mapping**: Internal port 5000 maps to external port 80
-- **Static Hosting**: Suitable for any static hosting provider
-- **No Database**: Purely client-side application
-
-### Future Considerations
-- **CDN Integration**: For optimized asset delivery
-- **Image Optimization**: When actual images are added
-- **Form Backend**: For contact form processing
-- **Analytics Integration**: For visitor tracking
-
-## User Preferences
-
-Preferred communication style: Simple, everyday language.
-
-## Changelog
-
-## Recent Changes
-
-- June 18, 2025: Successfully replaced hair salon website with comprehensive junk removal company website
-  - Built complete business website with 8 service categories
-  - Moved quote form to hero section and simplified to essential fields only
-  - Streamlined form to just name, phone, service type, and description
-  - Added transparent pricing section with 3 tiers
-  - Created 4-step process explanation
-  - Included customer testimonials and trust indicators
-  - Built responsive design optimized for conversions
-  - Added professional color scheme and modern UI elements
-
-Changelog:
-- June 18, 2025. Initial setup
-- June 18, 2025. Complete replacement with junk removal website
+- `index.html` — page content and metadata
+- `css/styles.css` — layout, colors, responsive rules, and motion preferences
+- `js/main.js` — mobile navigation, request-form feedback, and current year
+- `images/protea-salon-interior.jpg` — generated salon interior image
