@@ -24,6 +24,12 @@ Protea is a responsive, single-page salon website for Hair, Skin, and Nails serv
 
 The request form currently provides a local preview confirmation only. It is not connected to a booking inbox or backend; connect a scheduling service before accepting real appointment requests.
 
+## Confirmed Salon Details
+
+- Address: 417 N. Center Street, Durand, IL 61024 (linked to Google Maps)
+- Hours: Tuesday–Saturday, 10 AM–6 PM
+- Instagram: https://www.instagram.com/proteasalon/
+
 ## Run and Deployment
 
 - Development server: `python3 server.py`
