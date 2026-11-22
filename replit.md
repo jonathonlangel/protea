@@ -7,7 +7,7 @@ Protea is a responsive, single-page salon website for Hair, Skin, and Nails serv
 ## Technology
 
 - Semantic HTML, custom CSS, and vanilla JavaScript
-- Python's built-in HTTP server for local preview
+- Python static-file server with no-cache headers for preview
 - Google Fonts for Cormorant Garamond and DM Sans
 - Static files only; no build step or database
 
@@ -26,7 +26,7 @@ The request form currently provides a local preview confirmation only. It is not
 
 ## Run and Deployment
 
-- Development server: `python3 -m http.server 5000 --bind 0.0.0.0`
+- Development server: `python3 server.py`
 - Port 5000 is exposed as port 80
 - No compilation or database setup is required
 
