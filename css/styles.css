@@ -107,8 +107,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .booking-panel { min-width: 0; padding: 35px 30px 30px; background: var(--paper); color: var(--ink); }
 .booking-panel h3 { margin: 0; font: 500 33px/1.1 var(--serif); }
 .booking-intro { margin: 6px 0 20px; color: var(--muted); font-size: 11px; }
-.square-booking { width: 100%; min-width: 0; }
-.square-booking iframe { display: block; width: 100%; max-width: 100%; border: 0; }
+.booking-button { width: 100%; margin-top: 12px; background: var(--forest); color: white; }
+.booking-button:hover { background: #364332; color: white; }
 
 .site-footer { display: grid; justify-items: center; padding: 39px 24px 25px; background: #182018; color: #eeeade; text-align: center; }
 .brand--footer { flex-direction: column; gap: 3px; }

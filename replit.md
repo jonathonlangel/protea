@@ -17,12 +17,12 @@ Protea is a responsive, single-page salon website for Hair, Skin, and Nails serv
 - Salon interior hero image and service request calls to action
 - Hair, Skin, and Nails overview with service details
 - About section, image gallery, visit information, and footer
-- Embedded Square Appointments booking flow
+- Book Now links to the Square Appointments booking page
 - Keyboard navigation support and reduced-motion styles
 
 ## Contact Form
 
-The contact section embeds the Square Appointments booking flow using the salon-provided Square widget URL.
+The Book Now links open the salon's Square Appointments booking page in a new tab.
 
 ## Confirmed Salon Details
 
