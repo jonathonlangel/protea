@@ -22,17 +22,6 @@
     });
   }
 
-  const requestForm = document.querySelector("#request-form");
-  const status = document.querySelector("#form-status");
-  if (requestForm && status) {
-    requestForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-      if (!requestForm.reportValidity()) return;
-      status.textContent = "Thanks — the form is ready, but this preview is not connected to the salon’s booking inbox.";
-      requestForm.reset();
-    });
-  }
-
   const year = document.querySelector("#year");
   if (year) year.textContent = new Date().getFullYear();
 })();

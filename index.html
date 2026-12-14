@@ -133,7 +133,7 @@
         <div class="visit-copy">
           <p class="eyebrow eyebrow--light">Your time, your way</p>
           <h2>Make a little<br>time for you.</h2>
-          <p>We’d love to welcome you to Protea. Tell us what you’re looking for and we’ll help you find the right service.</p>
+          <p>We’d love to welcome you to Protea. Choose a service and appointment time through our online booking flow.</p>
           <div class="visit-meta">
             <div>
               <span>Find us</span>
@@ -142,24 +142,15 @@
             <div><span>Salon hours</span><p>Tuesday – Saturday<br>10 AM – 6 PM</p></div>
           </div>
         </div>
-        <form class="request-form" id="request-form">
+        <div class="booking-panel">
           <h3>Book Now</h3>
-          <p class="form-intro">Share a few details and we’ll be in touch.</p>
-          <label for="name">Your name <span aria-hidden="true">*</span></label>
-          <input id="name" name="name" autocomplete="name" required>
-          <label for="phone">Phone number <span aria-hidden="true">*</span></label>
-          <input id="phone" name="phone" type="tel" autocomplete="tel" required>
-          <label for="service">What are you interested in?</label>
-          <select id="service" name="service">
-            <option value="">Choose a service</option>
-            <option>Hair</option><option>Skin</option><option>Nails</option><option>Not sure yet</option>
-          </select>
-          <label for="message">Anything else? <span class="optional">(optional)</span></label>
-          <textarea id="message" name="message" rows="3" placeholder="Tell us a little about what you have in mind"></textarea>
-          <button class="button button--dark" type="submit">Book Now <span aria-hidden="true">↗</span></button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          <p class="form-note">This preview form is not connected to appointment scheduling yet.</p>
-        </form>
+          <p class="booking-intro">Select a service and appointment time with Square.</p>
+          <div class="square-booking" id="square-booking">
+            <!-- Start Square Appointments Embed Code -->
+            <script src="https://square.site/appointments/buyer/widget/bra18ym5iim1vj/2D9406AYSRMY1.js"></script>
+            <!-- End Square Appointments Embed Code -->
+          </div>
+        </div>
       </div>
     </section>
   </main>
