@@ -30,6 +30,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 /* A quiet, finite opening; hidden entirely unless the script is available. */
 .intro { display: none; }
 .js body.is-loading { position: relative; min-height: 100vh; min-height: 100dvh; background: #090a08; overflow: hidden; }
+.js body.is-loading::before { position: absolute; z-index: 999; inset: 0; content: ""; background: #090a08; pointer-events: none; }
 .js .intro { position: fixed; inset: 0; z-index: 1000; width: 100vw; height: 100vh; height: 100dvh; min-height: 100svh; display: grid; place-items: center; background: #090a08; color: #f0ede4; opacity: 0; visibility: hidden; transform: translateY(0); transition: transform .72s cubic-bezier(.76,0,.24,1), visibility 0s linear .72s; }
 .js body.is-loading .intro { opacity: 1; visibility: visible; transform: translateY(0); transition: transform .72s cubic-bezier(.76,0,.24,1), visibility 0s; }
 .js body.intro-complete .intro { opacity: 1; visibility: hidden; transform: translateY(-100%); }
