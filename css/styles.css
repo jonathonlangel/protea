@@ -168,7 +168,7 @@ h1 em, h2 em { color: #c1b79d; font-weight: 400; }
 .gallery-disclaimer { width: min(calc(100% - 64px), var(--page-width)); margin: 12px auto 0; color: #77776d; font-size: 8px; letter-spacing: .04em; }
 
 .site-footer { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; padding: 45px 24px 26px; background: #151a14; color: #eeeade; text-align: center; }
-.brand--footer { grid-column: 1; margin-bottom: 34px; }
+.brand--footer { grid-column: 1; margin-bottom: 34px; z-index: auto; }
 .brand--footer .brand-dot { display: none; }
 .brand--footer .brand-wordmark { font-size: 22px; }
 .brand--footer .brand-wordmark small { font-size: 8px; }
