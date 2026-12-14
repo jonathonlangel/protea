@@ -58,8 +58,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .brand-wordmark small { font: 500 7px/1 var(--sans); letter-spacing: .32em; }
 .site-nav { position: fixed; inset: 0; z-index: 22; display: flex; flex-direction: column; align-items: stretch; justify-content: center; gap: 0; padding: 90px max(10vw, 32px) 50px; background: #161b15; color: #f3efe6; opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .3s, visibility .3s, transform .3s; }
 .site-nav.is-open { opacity: 1; visibility: visible; transform: none; }
-.site-nav > a:not(.nav-book) { display: grid; grid-template-columns: 50px 1fr 24px; align-items: center; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.16); font: 400 clamp(30px, 5vw, 46px)/1.1 var(--serif); transition: color .2s; }
-.site-nav > a:not(.nav-book):hover { color: #c1b79d; }
+.site-nav > a { display: grid; grid-template-columns: 50px 1fr 24px; align-items: center; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.16); font: 400 clamp(30px, 5vw, 46px)/1.1 var(--serif); transition: color .2s; }
+.site-nav > a:hover { color: #c1b79d; }
 .site-nav > a > span { color: #bfa18f; font: 500 8px var(--sans); letter-spacing: .12em; }
 .site-nav > a > b { font: 400 15px var(--sans); text-align: right; }
 .nav-topline { display: flex; justify-content: space-between; margin-bottom: 22px; color: #aaad9d; font-size: 8px; letter-spacing: .14em; }
@@ -191,9 +191,8 @@ h1 em, h2 em { color: #c1b79d; font-weight: 400; }
   .brand-wordmark small { font-size: 7px; }
   .header-book { min-height: 39px; padding-inline: 11px; font-size: 8px; letter-spacing: .06em; }
   .site-nav { padding: 76px 10vw 45px; }
-  .site-nav > a:not(.nav-book) { display: grid; grid-template-columns: 43px 1fr 22px; align-items: center; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.16); font: 400 clamp(32px, 8vw, 46px)/1.15 var(--serif); }
-  .site-nav > a:not(.nav-book) { grid-template-columns: 43px 1fr 22px; }
-  .nav-book { grid-template-columns: 43px 1fr 22px; }
+  .site-nav > a { display: grid; grid-template-columns: 43px 1fr 22px; align-items: center; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.16); font: 400 clamp(32px, 8vw, 46px)/1.15 var(--serif); }
+  .site-nav > a { grid-template-columns: 43px 1fr 22px; }
   body.menu-open { overflow: hidden; }
   .hero { min-height: 620px; height: 100svh; }
   .hero-content { width: calc(100% - 44px); margin-top: 50px; }
