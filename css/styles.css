@@ -36,10 +36,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .js body.intro-complete .intro { opacity: 0; visibility: hidden; }
 .js body.is-loading .intro-center { position: fixed; top: 50vh; left: 50vw; transform: translate(-50%, -50%); }
 .intro-center { width: 160px; text-align: center; }
-.intro-wordmark { font: 400 28px/1 var(--serif); letter-spacing: .24em; }
+.intro-wordmark { font: 400 30px/1 var(--serif); letter-spacing: .24em; }
 .intro-rule { height: 2px; width: 100%; margin: 25px 0 13px; background: #4b4b43; }
 .intro-rule span { display: block; width: 0; height: 100%; background: #f0ede4; transition: width .25s linear; }
-.intro-meta { display: flex; justify-content: space-between; color: #aaa89d; font-size: 10px; letter-spacing: .2em; }
+.intro-meta { display: flex; justify-content: space-between; color: #aaa89d; font-size: 12px; letter-spacing: .2em; }
 .intro-count { min-width: 24px; text-align: right; }
 
 .site-header { position: absolute; inset: 0 0 auto; z-index: 20; color: #f2efe7; }

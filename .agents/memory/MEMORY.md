@@ -1,0 +1,1 @@
+- [Full-page loading overlays](loading-overlays.md) — cover the document, but keep the logo fixed to the visible viewport.
