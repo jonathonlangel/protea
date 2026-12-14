@@ -29,17 +29,18 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 /* A quiet, finite opening; hidden entirely unless the script is available. */
 .intro { display: none; }
-.js body.is-loading { min-height: 100vh; min-height: 100dvh; background: #090a08; overflow: hidden; }
-.js body.is-loading .intro { position: fixed; top: 0; right: 0; bottom: 0; left: 0; width: 100vw; height: 100vh; height: 100dvh; min-height: 100svh; }
+.js body.is-loading { position: relative; min-height: 100vh; min-height: 100dvh; background: #090a08; overflow: hidden; }
+.js body.is-loading .intro { position: absolute; inset: 0; width: 100%; height: auto; min-height: 100vh; min-height: 100dvh; }
 .js .intro { position: fixed; inset: 0; z-index: 1000; width: 100vw; height: 100vh; height: 100dvh; min-height: 100svh; display: grid; place-items: center; background: #090a08; color: #f0ede4; opacity: 0; visibility: hidden; transition: opacity .65s ease, visibility .65s; }
 .js body.is-loading .intro { opacity: 1; visibility: visible; }
 .js body.intro-complete .intro { opacity: 0; visibility: hidden; }
-.intro-center { width: 136px; text-align: center; }
-.intro-wordmark { font: 400 22px/1 var(--serif); letter-spacing: .24em; }
+.js body.is-loading .intro-center { position: fixed; top: 50vh; left: 50vw; transform: translate(-50%, -50%); }
+.intro-center { width: 160px; text-align: center; }
+.intro-wordmark { font: 400 28px/1 var(--serif); letter-spacing: .24em; }
 .intro-rule { height: 2px; width: 100%; margin: 25px 0 13px; background: #4b4b43; }
 .intro-rule span { display: block; width: 0; height: 100%; background: #f0ede4; transition: width .25s linear; }
-.intro-meta { display: flex; justify-content: space-between; color: #aaa89d; font-size: 9px; letter-spacing: .2em; }
-.intro-count { min-width: 22px; text-align: right; }
+.intro-meta { display: flex; justify-content: space-between; color: #aaa89d; font-size: 10px; letter-spacing: .2em; }
+.intro-count { min-width: 24px; text-align: right; }
 
 .site-header { position: absolute; inset: 0 0 auto; z-index: 20; color: #f2efe7; }
 .header-inner { position: relative; width: min(calc(100% - 72px), 1370px); height: 91px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; margin: auto; border-bottom: 1px solid rgba(242,239,231,.22); }
