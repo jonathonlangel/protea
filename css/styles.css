@@ -29,8 +29,16 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 /* A quiet, finite opening; hidden entirely unless the script is available. */
 .intro { display: none; }
-.js body.is-loading, .js body.intro-complete { position: relative; min-height: 100vh; min-height: 100dvh; background: #090a08; }
-.js body.is-loading { overflow: hidden; }
+.js body.is-loading, .js body.intro-complete {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 100svh;
+  overflow: hidden;
+  background: #090a08;
+}
 .js .intro { position: absolute; inset: 0; z-index: 1000; display: block; background: #090a08; visibility: hidden; }
 .js body.is-loading .intro { visibility: visible; }
 .js body.intro-complete .intro { background: transparent; visibility: hidden; transition: visibility 0s linear .72s; }
