@@ -1,6 +1,13 @@
 (() => {
   document.documentElement.classList.add("js");
 
+  const siteHeader = document.querySelector(".site-header");
+  const updateHeaderState = () => {
+    if (siteHeader) siteHeader.classList.toggle("is-scrolled", window.scrollY > 12);
+  };
+  window.addEventListener("scroll", updateHeaderState, { passive: true });
+  updateHeaderState();
+
   const menuButton = document.querySelector(".menu-toggle");
   const navigation = document.querySelector("#site-nav");
   let previousFocus = null;
