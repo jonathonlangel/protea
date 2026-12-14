@@ -82,7 +82,10 @@
       window.setTimeout(() => {
         document.body.classList.remove("is-loading");
         document.body.classList.add("intro-complete");
-        window.setTimeout(() => intro.remove(), reducedMotion ? 50 : 750);
+        window.setTimeout(() => {
+          intro.remove();
+          document.body.classList.remove("intro-complete");
+        }, reducedMotion ? 50 : 750);
       }, reducedMotion ? 50 : 180);
     };
     const tick = () => {
