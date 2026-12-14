@@ -2,7 +2,7 @@
 
 ## Overview
 
-Protea is a responsive, single-page salon website for Hair, Skin, and Nails services. Its visual direction follows the provided salon concepts: forest-green branding, warm ivory surfaces, editorial serif typography, natural greenery, and a calm local feel.
+Protea is a responsive, single-page salon website for Hair, Skin, and Nails services. Its visual direction uses forest-green branding, warm ivory surfaces, editorial serif typography, and a calm local feel.
 
 ## Technology
 
@@ -14,10 +14,12 @@ Protea is a responsive, single-page salon website for Hair, Skin, and Nails serv
 ## Page Features
 
 - Responsive header navigation with an accessible mobile menu
-- Salon interior hero image and service request calls to action
+- Full-screen editorial hero with Square booking calls to action
 - Hair, Skin, and Nails overview with service details
 - About section, image gallery, visit information, and footer
+- Accessible overlay navigation, loading introduction, and reduced-motion support
 - Book Now links to the Square Appointments booking page
+- Native SMS links for Text Us contact
 - Keyboard navigation support and reduced-motion styles
 
 ## Contact Form
@@ -29,6 +31,7 @@ The Book Now links open the salon's Square Appointments booking page in a new ta
 - Address: 417 N. Center Street, Durand, IL 61024 (linked to Google Maps)
 - Hours: Tuesday–Saturday, 10 AM–6 PM
 - Instagram: https://www.instagram.com/proteasalon/
+- Text: 815-275-2128
 
 ## Run and Deployment
 
@@ -41,4 +44,4 @@ The Book Now links open the salon's Square Appointments booking page in a new ta
 - `index.html` — page content and metadata
 - `css/styles.css` — layout, colors, responsive rules, and motion preferences
 - `js/main.js` — mobile navigation and current year
-- `images/protea-salon-interior.jpg` — generated salon interior image
+- The hero and gallery use abstract visual treatments until authentic Protea photos are supplied
