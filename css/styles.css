@@ -39,11 +39,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
   overflow: hidden;
   background: #090a08;
 }
-.js .intro { position: absolute; inset: 0; z-index: 1000; display: block; background: #090a08; visibility: hidden; }
-.js body.is-loading .intro { visibility: visible; }
-.js body.intro-complete .intro { background: transparent; visibility: hidden; transition: visibility 0s linear .72s; }
-.intro-curtain { position: fixed; inset: 0; display: grid; place-items: center; background: #090a08; color: #f0ede4; transform: translateY(0); transition: transform .72s cubic-bezier(.76,0,.24,1); }
-.js body.intro-complete .intro-curtain { transform: translateY(-100%); }
+.js .intro { position: absolute; inset: 0; z-index: 1000; display: block; background: #090a08; visibility: hidden; transform: translateY(0); transition: transform .72s cubic-bezier(.76,0,.24,1), visibility 0s linear .72s; }
+.js body.is-loading .intro { visibility: visible; transform: translateY(0); transition: transform .72s cubic-bezier(.76,0,.24,1), visibility 0s; }
+.js body.intro-complete .intro { background: #090a08; visibility: hidden; transform: translateY(-100%); }
+.intro-curtain { position: absolute; inset: 0; display: grid; place-items: center; background: transparent; color: #f0ede4; }
 .intro-center { width: 160px; text-align: center; }
 .intro-wordmark { font: 400 30px/1 var(--serif); letter-spacing: .24em; }
 .intro-rule { height: 2px; width: 100%; margin: 25px 0 13px; background: #4b4b43; }
