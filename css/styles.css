@@ -117,7 +117,7 @@ h1 em, h2 em { color: #c1b79d; font-weight: 400; }
 .story-copy .eyebrow { margin-bottom: 17px; }
 .story-headline, .visit-copy h2 { margin: 0 0 24px; font: 400 clamp(46px, 5.5vw, 72px)/.93 var(--serif); letter-spacing: -.04em; }
 .story-headline em { color: #917564; }
-.story-copy > p:not(.eyebrow) { color: #686a60; font-size: 12px; line-height: 2; }
+.story-copy > p { color: #686a60; font-size: 14px; line-height: 2; }
 .text-link { display: inline-flex; align-items: center; gap: 11px; margin-top: 16px; padding-bottom: 5px; border-bottom: 1px solid #aaa28f; font-size: 9px; letter-spacing: .05em; transition: gap .2s; }
 .text-link:hover { gap: 17px; }
 .service-details { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--sand); border-bottom: 1px solid var(--sand); }
