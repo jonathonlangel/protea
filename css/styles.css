@@ -167,36 +167,20 @@ h1 em, h2 em { color: #c1b79d; font-weight: 400; }
 .tile-label i { font-style: normal; opacity: .7; }
 .gallery-disclaimer { width: min(calc(100% - 64px), var(--page-width)); margin: 12px auto 0; color: #77776d; font-size: 8px; letter-spacing: .04em; }
 
-.visit-section { padding: 106px 0; background: var(--forest); color: #f3efe6; }
-.visit-inner { display: grid; grid-template-columns: 1fr minmax(310px, 440px); gap: clamp(55px, 10vw, 145px); align-items: center; }
-.visit-copy { max-width: 470px; }
-.visit-copy .eyebrow { margin-bottom: 20px; }
-.visit-copy h2 { font-size: clamp(54px, 6vw, 78px); }
-.visit-copy h2 em { color: #c7bba2; }
-.visit-copy > p:not(.eyebrow) { max-width: 385px; color: #c3c5b8; font-size: 11px; line-height: 2; }
-.visit-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 42px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.23); }
-.visit-meta span { color: #c8bca6; font-size: 8px; letter-spacing: .15em; text-transform: uppercase; }
-.visit-meta p { margin: 7px 0 0; color: #f0ede4; font-size: 11px; line-height: 1.8; }
-.visit-meta a:hover { text-decoration: underline; text-underline-offset: 3px; }
-.booking-panel { min-width: 0; padding: 39px 32px 34px; background: #efebe1; color: var(--ink); }
-.booking-index { color: #77776c; font-size: 8px; letter-spacing: .17em; }
-.booking-panel h3 { margin: 17px 0 0; font: 500 37px/1.1 var(--serif); }
-.booking-intro { margin: 8px 0 24px; color: var(--muted); font-size: 10px; }
-.button--dark { background: var(--forest); color: #f5f1e8; }
-.button--dark:hover { background: #344032; }
-.booking-button { width: 100%; }
 .site-footer { display: grid; justify-items: center; padding: 45px 24px 26px; background: #151a14; color: #eeeade; text-align: center; }
 .brand--footer .brand-wordmark { font-size: 19px; }
 .brand--footer .brand-wordmark small { font-size: 7px; }
 .footer-tagline { margin: 20px 0 21px; font: 400 22px var(--serif); }
-.footer-details { width: min(100%, 700px); display: flex; justify-content: center; flex-wrap: wrap; gap: 12px 30px; color: #b8b9ad; font-size: 9px; }
-.social-links a:hover { color: #fff; }
-.copyright { margin: 27px 0 0; padding-top: 16px; width: min(100%, 700px); border-top: 1px solid rgba(255,255,255,.16); color: #85897e; font-size: 8px; letter-spacing: .04em; }
+.footer-details { width: min(100%, 900px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; color: #b8b9ad; font-size: 10px; text-align: left; }
+.footer-detail { display: grid; align-content: start; gap: 8px; line-height: 1.7; }
+.footer-detail-label { color: #c8bca6; font-size: 8px; letter-spacing: .15em; text-transform: uppercase; }
+.footer-detail a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.copyright { margin: 27px 0 0; padding-top: 16px; width: min(100%, 900px); border-top: 1px solid rgba(255,255,255,.16); color: #85897e; font-size: 8px; letter-spacing: .04em; }
 
 @media (min-width: 1500px) { .hero-content { width: min(calc(100% - 120px), 1240px); } }
 @media (max-width: 900px) {
   .story { gap: 55px; padding-block: 88px; }
-  .visit-inner { gap: 48px; }
+  .footer-details { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
   html { scroll-padding-top: 18px; }
@@ -238,17 +222,11 @@ h1 em, h2 em { color: #c1b79d; font-weight: 400; }
   .gallery-grid { width: calc(100% - 40px); height: auto; grid-template-columns: 1fr 1fr; grid-template-rows: 230px 170px; gap: 9px; }
   .gallery-tile--one { grid-column: 1 / -1; }
   .gallery-disclaimer { width: calc(100% - 40px); line-height: 1.7; }
-  .visit-section { padding: 69px 0; }
-  .visit-inner { grid-template-columns: 1fr; gap: 37px; }
-  .visit-copy h2 { font-size: 59px; }
-  .visit-meta { margin-top: 30px; gap: 18px; }
-  .booking-panel { padding: 30px 23px 25px; }
 }
 @media (max-width: 390px) {
   .hero h1 { font-size: 58px; }
   .brand-wordmark small { margin-left: 7px; letter-spacing: .12em; }
   .instagram-handle { display: none; }
-  .visit-meta { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-rows: 195px 145px; }
 }
 @media (prefers-reduced-motion: reduce) {
