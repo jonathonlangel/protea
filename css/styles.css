@@ -78,6 +78,11 @@ html:not(.js) .nav-note { display: block; }
 .button:hover { transform: translateY(-2px); }
 .button--small { min-height: 43px; padding-inline: 19px; border-color: rgba(242,239,231,.65); background: transparent; color: #f2efe7; }
 .button--small:hover { background: #f2efe7; color: var(--forest-deep); }
+.booking-status { cursor: default; white-space: nowrap; text-transform: none; }
+.button.booking-status:hover { transform: none; }
+.header-book.booking-status { max-width: 100%; padding-inline: 12px; font-size: 9px; letter-spacing: .04em; }
+.site-nav > .booking-status { flex-shrink: 0; display: grid; grid-template-columns: 50px 1fr 24px; align-items: center; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.16); color: #c1b79d; font: 400 clamp(20px, 3vw, 30px)/1.2 var(--serif); }
+.site-nav > .booking-status > span { color: #bfa18f; font: 500 8px var(--sans); letter-spacing: .12em; }
 
 .hero { isolation: isolate; position: relative; min-height: 640px; height: 100svh; display: flex; align-items: center; overflow: hidden; padding-bottom: 66px; background: var(--forest-deep); color: #f4f0e6; }
 .hero::before { position: absolute; z-index: -1; inset: 0; content: ""; background: linear-gradient(180deg, rgba(9,10,8,.35), rgba(9,10,8,.47) 50%, rgba(9,10,8,.66)), linear-gradient(90deg, rgba(9,10,8,.38), rgba(9,10,8,.18) 70%, rgba(9,10,8,.28)), url("../images/protea-storefront-sunset.webp") center 47% / cover no-repeat; }
@@ -189,7 +194,7 @@ h1 em, h2 em { color: #c1b79d; font-weight: 400; }
   .header-inner { width: calc(100% - 40px); height: 72px; }
   .brand-wordmark { font-size: 20px; }
   .brand-wordmark small { font-size: 7px; }
-  .header-book { min-height: 39px; padding-inline: 11px; font-size: 8px; letter-spacing: .06em; }
+  .header-book.booking-status { min-height: 39px; padding-inline: 8px; font-size: 7px; letter-spacing: .02em; }
   .site-nav { padding: 76px 10vw 45px; }
   .site-nav > a { display: grid; grid-template-columns: 43px 1fr 22px; align-items: center; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.16); font: 400 clamp(32px, 8vw, 46px)/1.15 var(--serif); }
   .site-nav > a { grid-template-columns: 43px 1fr 22px; }
