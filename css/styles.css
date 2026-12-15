@@ -80,7 +80,7 @@ html:not(.js) .nav-note { display: block; }
 .button--small:hover { background: #f2efe7; color: var(--forest-deep); }
 
 .hero { isolation: isolate; position: relative; min-height: 640px; height: 100svh; display: flex; align-items: center; overflow: hidden; padding-bottom: 66px; background: var(--forest-deep); color: #f4f0e6; }
-.hero::before { position: absolute; z-index: -1; inset: 0; content: ""; background: radial-gradient(ellipse at 78% 53%, rgba(135,139,105,.19), transparent 36%), radial-gradient(ellipse at 90% 5%, rgba(154,108,86,.16), transparent 32%), linear-gradient(110deg, #11120f 10%, #1e271e 60%, #23291f); }
+.hero::before { position: absolute; z-index: -1; inset: 0; content: ""; background: linear-gradient(180deg, rgba(9,10,8,.35), rgba(9,10,8,.47) 50%, rgba(9,10,8,.66)), linear-gradient(90deg, rgba(9,10,8,.38), rgba(9,10,8,.18) 70%, rgba(9,10,8,.28)), url("../images/protea-storefront-sunset.webp") center 47% / cover no-repeat; }
 .hero-content { position: relative; z-index: 2; width: min(calc(100% - 100px), 1240px); display: grid; justify-items: center; margin: 43px auto 0; text-align: center; }
 .eyebrow { display: flex; align-items: center; gap: 11px; margin: 0 0 20px; color: #77796c; font-size: 11px; font-weight: 600; letter-spacing: .19em; line-height: 1.5; text-transform: uppercase; }
 .eyebrow--light { color: #c9c6b8; }
@@ -94,7 +94,7 @@ h1 em, h2 em { color: #c1b79d; font-weight: 400; }
 .button--light:hover { background: #fffaf1; }
 .hero-secondary { display: inline-flex; align-items: center; gap: 14px; padding: 11px 0; border-bottom: 1px solid rgba(243,239,229,.43); font-size: 12px; letter-spacing: .06em; transition: gap .2s; }
 .hero-secondary:hover { gap: 20px; }
-.hero-art { position: absolute; inset: 0 0 0 40%; overflow: hidden; pointer-events: none; }
+.hero-art { display: none; }
 .hero-orbit { position: absolute; width: min(62vw, 780px); aspect-ratio: 1; border: 1px solid rgba(220,213,194,.15); border-radius: 50%; transform: translate(16%, 6%); }
 .hero-orbit--two { width: min(45vw, 570px); transform: translate(48%, 31%); border-color: rgba(196,133,111,.2); }
 .hero-sun { position: absolute; width: min(27vw, 360px); aspect-ratio: 1; top: 18%; right: 9%; border-radius: 50%; background: radial-gradient(circle at 35% 37%, rgba(194,152,125,.34), rgba(141,123,95,.08) 56%, transparent 70%); }
@@ -195,6 +195,7 @@ h1 em, h2 em { color: #c1b79d; font-weight: 400; }
   .site-nav > a { grid-template-columns: 43px 1fr 22px; }
   body.menu-open { overflow: hidden; }
   .hero { min-height: 620px; height: 100svh; }
+  .hero::before { background-position: center, center, 32% 85%; background-size: auto, auto, auto 120%; }
   .hero-content { width: calc(100% - 44px); margin-top: 50px; }
   .hero h1 { font-size: clamp(62px, 14.6vw, 94px); }
   .hero-art { inset-inline-start: 14%; opacity: .72; }
