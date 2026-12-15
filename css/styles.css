@@ -195,7 +195,7 @@ h1 em, h2 em { color: #c1b79d; font-weight: 400; }
   .site-nav > a { grid-template-columns: 43px 1fr 22px; }
   body.menu-open { overflow: hidden; }
   .hero { min-height: 620px; height: 100svh; }
-  .hero::before { background-position: center, center, 32% 85%; background-size: auto, auto, auto 120%; }
+  .hero::before { background-position: center, center, 83% center; background-size: auto, auto, cover; }
   .hero-content { width: calc(100% - 44px); margin-top: 50px; }
   .hero h1 { font-size: clamp(62px, 14.6vw, 94px); }
   .hero-art { inset-inline-start: 14%; opacity: .72; }
