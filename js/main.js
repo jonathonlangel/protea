@@ -1,5 +1,10 @@
 (() => {
   document.documentElement.classList.add("js");
+  if (window.lucide) {
+    window.lucide.createIcons();
+  } else {
+    console.error("Lucide icon library failed to load.");
+  }
 
   const siteHeader = document.querySelector(".site-header");
   const updateHeaderState = () => {

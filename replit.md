@@ -9,6 +9,7 @@ Protea is a responsive, single-page salon website for Hair, Skin, and Nails serv
 - Semantic HTML, custom CSS, and vanilla JavaScript
 - Python static-file server with no-cache headers for preview
 - Google Fonts for Cormorant Garamond and DM Sans
+- Lucide icons loaded from the unpkg CDN
 - Static files only; no build step or database
 
 ## Page Features
