@@ -110,7 +110,7 @@ h1 em, h2 em { color: #c1b79d; font-weight: 400; }
 .hero-stem { position: absolute; width: 1px; height: 78%; top: 10%; right: 24%; background: linear-gradient(transparent, rgba(177,178,142,.38), transparent); transform: rotate(32deg); transform-origin: bottom; }
 .hero-stem--b { height: 60%; top: 20%; right: 38%; transform: rotate(-26deg); background: linear-gradient(transparent, rgba(185,133,113,.35), transparent); }
 .art-note { position: absolute; top: 40%; right: 11%; color: rgba(231,225,209,.46); font-size: 9px; letter-spacing: .22em; line-height: 1.8; }
-.hero-bottom { position: absolute; inset: auto 4.5% 65px; display: flex; justify-content: space-between; color: rgba(242,239,231,.62); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; }
+.hero-bottom { position: absolute; inset: auto 4.5% 65px; display: flex; justify-content: center; color: rgba(242,239,231,.62); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; }
 .hero-social-bar { position: absolute; inset: auto 0 0; z-index: 3; min-height: 53px; display: flex; align-items: center; justify-content: center; gap: 11px; border-top: 1px solid rgba(242,239,231,.24); color: rgba(242,239,231,.78); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; }
 .hero-social-bar a { color: #f3efe6; transition: color .2s; }
 .hero-social-bar a:hover { color: #c1b79d; }
@@ -181,7 +181,7 @@ h1 em, h2 em { color: #c1b79d; font-weight: 400; }
 .brand--footer .brand-dot { display: none; }
 .brand--footer .brand-wordmark { font-size: 22px; }
 .brand--footer .brand-wordmark small { font-size: 8px; }
-.footer-details { width: min(100%, 900px); display: grid; justify-items: center; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; color: #b8b9ad; font-size: 12px; text-align: center; }
+.footer-details { width: min(100%, 900px); display: grid; justify-items: center; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; color: #b8b9ad; font-size: 12px; text-align: center; }
 .footer-detail { display: grid; justify-items: center; align-content: start; gap: 8px; line-height: 1.7; }
 .footer-detail-label { color: #c8bca6; font-size: 10px; letter-spacing: .15em; text-transform: uppercase; }
 .footer-detail a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
